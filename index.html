@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>동하회사 사이트 테스트</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      color: #1f2937;
+      line-height: 1.6;
+      background: #ffffff;
+    }
+    header {
+      position: sticky; top: 0;
+      background: rgba(255,255,255,0.95);
+      border-bottom: 1px solid #e5e7eb;
+      z-index: 10;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+    .logo { font-size: 1.4rem; font-weight: 800; color: #1e3a8a; text-decoration: none; }
+    .nav ul { display: flex; gap: 24px; list-style: none; }
+    .nav a { color: #374151; text-decoration: none; font-weight: 500; }
+    .nav a:hover { color: #1e3a8a; }
+
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      color: #fff;
+      padding: 120px 0 100px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 2.6rem; margin-bottom: 16px; }
+    .hero p { font-size: 1.15rem; opacity: 0.9; margin-bottom: 32px; }
+    .btn {
+      display: inline-block;
+      background: #fff; color: #1e3a8a;
+      padding: 12px 28px; border-radius: 8px;
+      font-weight: 700; text-decoration: none;
+    }
+    .btn:hover { background: #e0e7ff; }
+
+    section { padding: 80px 0; }
+    section h2 { font-size: 1.9rem; text-align: center; margin-bottom: 12px; color: #111827; }
+    .sub { text-align: center; color: #6b7280; margin-bottom: 48px; }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+    .card {
+      border: 1px solid #e5e7eb; border-radius: 12px;
+      padding: 28px; background: #fff;
+    }
+    .card h3 { margin-bottom: 8px; color: #1e3a8a; }
+    .card p { color: #4b5563; }
+
+    .alt { background: #f9fafb; }
+    .about { max-width: 720px; margin: 0 auto; text-align: center; color: #374151; }
+
+    .contact-list { list-style: none; max-width: 480px; margin: 0 auto; }
+    .contact-list li { padding: 14px 0; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; }
+    .contact-list strong { color: #111827; }
+
+    footer { background: #111827; color: #9ca3af; text-align: center; padding: 28px 0; font-size: 0.9rem; }
+
+    @media (max-width: 640px) {
+      .nav ul { gap: 14px; font-size: 0.9rem; }
+      .hero { padding: 80px 0 70px; }
+      .hero h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="logo">동하회사</a>
+      <ul>
+        <li><a href="#about">회사소개</a></li>
+        <li><a href="#services">사업분야</a></li>
+        <li><a href="#contact">문의</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="container">
+      <h1>동하회사 사이트 테스트</h1>
+      <p>GitHub Pages로 배포한 테스트 페이지입니다.</p>
+      <a href="#contact" class="btn">문의하기</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <h2>회사소개</h2>
+      <p class="sub">About Us</p>
+      <p class="about">
+        동하회사는 고객의 신뢰를 바탕으로 성장하는 기업입니다.
+        이 페이지는 회사 홈페이지 구축을 위한 테스트 버전이며,
+        실제 내용은 추후 업데이트될 예정입니다.
+      </p>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="container">
+      <h2>사업분야</h2>
+      <p class="sub">Our Services</p>
+      <div class="cards">
+        <div class="card">
+          <h3>사업분야 1</h3>
+          <p>첫 번째 사업분야에 대한 설명이 들어갈 자리입니다.</p>
+        </div>
+        <div class="card">
+          <h3>사업분야 2</h3>
+          <p>두 번째 사업분야에 대한 설명이 들어갈 자리입니다.</p>
+        </div>
+        <div class="card">
+          <h3>사업분야 3</h3>
+          <p>세 번째 사업분야에 대한 설명이 들어갈 자리입니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>문의</h2>
+      <p class="sub">Contact</p>
+      <ul class="contact-list">
+        <li><strong>주소</strong><span>(주소 입력 예정)</span></li>
+        <li><strong>전화</strong><span>(전화번호 입력 예정)</span></li>
+        <li><strong>이메일</strong><span>(이메일 입력 예정)</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 동하회사. All rights reserved.
+  </footer>
+</body>
+</html>
