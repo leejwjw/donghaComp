@@ -74,9 +74,7 @@
             [
               ['mega.solutions.c1', '산업별', [
                 ['sol.dc.title', '데이터센터 · 서버실', 'html/solutions.html#datacenter'],
-                ['sol.fac.title', '공장 · 산업설비', 'html/solutions.html#factory']
-              ]],
-              ['', '', [
+                ['sol.fac.title', '공장 · 산업설비', 'html/solutions.html#factory'],
                 ['sol.med.title', '의료 · 연구시설', 'html/solutions.html#medical'],
                 ['sol.off.title', '사무실 · 매장', 'html/solutions.html#office']
               ]]
@@ -180,9 +178,7 @@
         '<a href="' + R + href + '" class="mega-overview" data-i18n="' + linkKey + '">' + linkText + '</a>';
     cols.forEach(function (col) {
       html += '<ul class="mega-col">';
-      html += col[0]
-        ? '<li class="mega-title" data-i18n="' + col[0] + '">' + col[1] + '</li>'
-        : '<li class="mega-title">&nbsp;</li>';
+      html += '<li class="mega-title" data-i18n="' + col[0] + '">' + col[1] + '</li>';
       col[2].forEach(function (it) {
         html += '<li><a href="' + R + it[2] + '" data-i18n="' + it[0] + '">' + it[1] + '</a></li>';
       });
