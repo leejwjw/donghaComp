@@ -150,6 +150,29 @@
     });
   }
 
+  /* ---------- 언어 선택 (지구본) ---------- */
+  var langMenu = document.querySelector('.lang-menu');
+  if (langMenu) {
+    var langToggle = langMenu.querySelector('.lang-toggle');
+    function setLangOpen(open) {
+      langMenu.classList.toggle('is-open', open);
+      langToggle.setAttribute('aria-expanded', String(open));
+    }
+    langToggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setLangOpen(!langMenu.classList.contains('is-open'));
+    });
+    langMenu.querySelectorAll('.lang-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () { setLangOpen(false); langToggle.focus(); });
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.lang-menu')) setLangOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setLangOpen(false);
+    });
+  }
+
   /* ---------- 하위 페이지: 섹션 이동 바 ---------- */
   var subnav = document.querySelector('.subnav');
   if (subnav) {

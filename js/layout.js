@@ -28,11 +28,6 @@
         '<li class="util-hide-sm"><a href="' + R + 'html/support.html" data-i18n="util.support">고객지원</a></li>' +
         '<li class="util-hide-sm"><a href="' + R + 'html/about.html#location" data-i18n="util.location">오시는 길</a></li>' +
         '<li><a href="tel:0314772701" class="utility-tel"><span data-i18n="util.tel">대표</span> ' + TEL + '</a></li>' +
-        '<li class="lang-switch" role="group" aria-label="Language">' +
-          '<button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">KOR</button>' +
-          '<span aria-hidden="true">|</span>' +
-          '<button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>' +
-        '</li>' +
       '</ul>' +
     '</div>' +
   '</div>' +
@@ -123,16 +118,27 @@
 
         '</ul>' +
         '<div class="gnb-mobile-cta">' +
-          '<div class="lang-switch lang-switch-mobile" role="group" aria-label="Language">' +
-            '<button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">한국어</button>' +
-            '<button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>' +
-          '</div>' +
           '<a href="' + R + 'html/support.html#contact" class="btn btn-primary btn-block" data-i18n="cta.quote">견적 문의</a>' +
           '<a href="tel:0314772701" class="btn btn-outline btn-block">' + TEL + '</a>' +
         '</div>' +
       '</nav>' +
 
       '<div class="header-actions">' +
+        '<div class="lang-menu">' +
+          '<button type="button" class="lang-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="langList" aria-label="Language / 언어">' +
+            '<svg class="globe" viewBox="0 0 24 24" aria-hidden="true">' +
+              '<circle cx="12" cy="12" r="9"/>' +
+              '<path d="M3 12h18"/>' +
+              '<path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>' +
+            '</svg>' +
+            '<span class="lang-current">KO</span>' +
+            '<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>' +
+          '</button>' +
+          '<ul class="lang-list" id="langList" role="menu">' +
+            '<li role="none"><button type="button" role="menuitemradio" class="lang-btn" data-lang="ko" aria-checked="true"><span>한국어</span><small>KO</small></button></li>' +
+            '<li role="none"><button type="button" role="menuitemradio" class="lang-btn" data-lang="en" aria-checked="false"><span>English</span><small>EN</small></button></li>' +
+          '</ul>' +
+        '</div>' +
         '<a href="' + R + 'html/support.html#contact" class="btn btn-primary btn-sm header-cta" data-i18n="cta.quote">견적 문의</a>' +
         '<button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-controls="gnb" aria-expanded="false"><span></span><span></span><span></span></button>' +
       '</div>' +

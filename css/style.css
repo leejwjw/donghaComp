@@ -79,13 +79,33 @@ body.menu-open { overflow: hidden; }
 .utility-links { display: flex; gap: 22px; }
 .utility-links a:hover { color: #fff; }
 .utility-tel { color: #fff; font-weight: 700; }
-.lang-switch { display: flex; align-items: center; gap: 6px; color: rgba(255,255,255,.35); }
-.lang-btn { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: rgba(255,255,255,.6); padding: 2px 2px; }
-.lang-btn:hover { color: #fff; }
-.lang-btn.is-active { color: #fff; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--sky); text-decoration-thickness: 2px; }
-.lang-switch-mobile { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 1px solid var(--gray-200); border-radius: 2px; overflow: hidden; margin-bottom: 6px; }
-.lang-switch-mobile .lang-btn { height: 42px; font-size: 15px; letter-spacing: 0; color: var(--gray-700); text-decoration: none; }
-.lang-switch-mobile .lang-btn.is-active { background: var(--blue); color: #fff; }
+/* 언어 선택 (헤더 우측 지구본) */
+.lang-menu { position: relative; }
+.lang-toggle {
+  display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 10px;
+  border: 1px solid var(--gray-200); border-radius: 2px; color: var(--gray-900);
+  font-size: 14px; font-weight: 700; letter-spacing: .04em; transition: border-color .2s, color .2s;
+}
+.lang-toggle:hover, .lang-menu.is-open .lang-toggle { border-color: var(--blue); color: var(--blue); }
+.lang-toggle .globe { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.lang-toggle .chev { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 1.8; transition: transform .2s; }
+.lang-menu.is-open .chev { transform: rotate(180deg); }
+.lang-list {
+  position: absolute; right: 0; top: calc(100% + 8px); min-width: 168px; z-index: 130;
+  background: #fff; border: 1px solid var(--gray-200); border-top: 3px solid var(--blue);
+  box-shadow: 0 12px 28px rgba(7, 26, 51, .12);
+  opacity: 0; visibility: hidden; transform: translateY(-4px); transition: opacity .15s, transform .15s, visibility .15s;
+}
+.lang-menu.is-open .lang-list { opacity: 1; visibility: visible; transform: none; }
+.lang-list .lang-btn {
+  display: flex; justify-content: space-between; align-items: center; width: 100%;
+  padding: 12px 16px; font-size: 15px; font-weight: 600; color: var(--gray-700); text-align: left;
+}
+.lang-list .lang-btn small { font-size: 12px; font-weight: 800; letter-spacing: .08em; color: var(--gray-500); }
+.lang-list li + li .lang-btn { border-top: 1px solid var(--gray-200); }
+.lang-list .lang-btn:hover { background: var(--blue-50); color: var(--blue); }
+.lang-list .lang-btn.is-active { color: var(--blue); font-weight: 800; }
+.lang-list .lang-btn.is-active small { color: var(--blue); }
 
 /* ---------- Header / GNB ---------- */
 .site-header {

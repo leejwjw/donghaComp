@@ -76,7 +76,10 @@
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       var on = btn.getAttribute('data-lang') === current;
       btn.classList.toggle('is-active', on);
-      btn.setAttribute('aria-pressed', String(on));
+      btn.setAttribute('aria-checked', String(on));
+    });
+    document.querySelectorAll('.lang-current').forEach(function (el) {
+      el.textContent = current === 'en' ? 'EN' : 'KO';
     });
 
     try { localStorage.setItem(STORAGE_KEY, current); } catch (e) { /* 저장 불가 환경 무시 */ }
