@@ -98,30 +98,6 @@
     if (!isMobile() && gnb.classList.contains('is-open')) closeMobileMenu();
   });
 
-  /* ---------- 제품 탭 필터 ---------- */
-  var tabs = document.querySelectorAll('.tab');
-  var cards = document.querySelectorAll('.product-card');
-
-  function applyFilter(filter) {
-    tabs.forEach(function (t) {
-      var active = t.dataset.filter === filter;
-      t.classList.toggle('is-active', active);
-      t.setAttribute('aria-selected', String(active));
-    });
-    cards.forEach(function (card) {
-      var show = filter === 'all' || card.dataset.category === filter;
-      card.classList.toggle('is-hidden', !show);
-      if (show) card.classList.add('is-visible');
-    });
-  }
-  tabs.forEach(function (t) {
-    t.addEventListener('click', function () { applyFilter(t.dataset.filter); });
-  });
-  // 메가메뉴의 제품 링크 → 해당 탭 선택
-  document.querySelectorAll('[data-filter]:not(.tab)').forEach(function (link) {
-    link.addEventListener('click', function () { applyFilter(link.dataset.filter); });
-  });
-
   /* ---------- FAQ: 하나만 열기 ---------- */
   var faqs = document.querySelectorAll('.faq-item');
   faqs.forEach(function (d) {
@@ -173,6 +149,56 @@
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   }
+
+  /* ---------- 하위 페이지: 섹션 이동 바 ---------- */
+  var subnav = document.querySelector('.subnav');
+  if (subnav) {
+    var links = subnav.querySelectorAll('a[href^="#"]');
+    var sections = [];
+    links.forEach(function (a) {
+      var sec = document.querySelector(a.getAttribute('href'));
+      if (sec) sections.push({ link: a, el: sec });
+    });
+
+    // 고정 헤더 + 섹션 바 높이만큼 앵커 위치를 내린다
+    function setScrollPadding() {
+      document.documentElement.style.scrollPaddingTop = (header.offsetHeight + subnav.offsetHeight) + 'px';
+    }
+    setScrollPadding();
+    window.addEventListener('resize', setScrollPadding);
+
+    function spy() {
+      var line = header.offsetHeight + subnav.offsetHeight + 40;
+      var current = null;
+      sections.forEach(function (s) {
+        if (s.el.getBoundingClientRect().top - line <= 0) current = s;
+      });
+      // 페이지 끝에 닿으면 마지막 섹션
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = sections[sections.length - 1];
+      }
+      links.forEach(function (a) { a.classList.toggle('is-active', !!current && a === current.link); });
+      if (current) {
+        var l = current.link, bar = l.parentElement;
+        if (l.offsetLeft < bar.scrollLeft || l.offsetLeft + l.offsetWidth > bar.scrollLeft + bar.clientWidth) {
+          bar.scrollLeft = l.offsetLeft - 16;
+        }
+      }
+    }
+    window.addEventListener('scroll', spy, { passive: true });
+    spy();
+  }
+
+  /* ---------- 다른 페이지에서 #섹션 링크로 들어왔을 때 위치 맞추기 ---------- */
+  function scrollToHash() {
+    if (!location.hash) return;
+    var target;
+    try { target = document.querySelector(decodeURIComponent(location.hash)); } catch (e) { return; }
+    if (!target) return;
+    var offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || header.offsetHeight;
+    window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - offset, behavior: 'auto' });
+  }
+  window.addEventListener('load', function () { setTimeout(scrollToHash, 0); });
 
   /* ---------- 연도 ---------- */
   var year = document.getElementById('year');

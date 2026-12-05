@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>서비스 | 태일엔지니어링</title>
+  <meta name="description" content="UPS · AVR 설치, 정기 점검, 배터리 교체, 긴급 A/S 안내">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-root="../" data-page="services" data-i18n-title="svc.page.meta">
+  <script src="../js/layout.js" data-part="header"></script>
+
+  <main id="main">
+    <section class="page-hero" style="--bg: url('../images/service.jpg')">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html" data-i18n="crumb.home">홈</a><span aria-hidden="true">/</span><span data-i18n="nav.services">서비스</span></nav>
+        <p class="eyebrow">SERVICE</p>
+        <h1 data-i18n="svc.title">설치부터 유지보수까지,<br>한 곳에서 책임집니다</h1>
+        <p data-i18n="svc.desc">판매로 끝나지 않습니다. 장비가 수명을 다할 때까지 전원 설비를 관리합니다.</p>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="page sections">
+      <div class="container subnav-inner">
+        <a href="#process" data-i18n="mega.services.s0">서비스 절차</a>
+        <a href="#inspection" data-i18n="mega.services.s2">정기 점검</a>
+        <a href="#battery" data-i18n="mega.services.s3">배터리 교체 · 폐배터리 처리</a>
+        <a href="#emergency" data-i18n="mega.services.s4">긴급 A/S 출동</a>
+      </div>
+    </nav>
+
+    <!-- 절차 -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">PROCESS</p>
+          <h2 data-i18n="mega.services.s0">서비스 절차</h2>
+        </div>
+        <ol class="process-grid">
+          <li class="reveal"><span class="step-num">01</span><h3 data-i18n="svc.1.t">현장 진단 · 설계</h3><p data-i18n="sv.p1">연결할 장비와 부하 용량, 설치 공간, 전원 상태를 확인하고 최적의 장비와 구성을 제안합니다.</p></li>
+          <li class="reveal"><span class="step-num">02</span><h3 data-i18n="sv.p2.t">견적 · 계약</h3><p data-i18n="sv.p2">필요한 장비와 공사 범위를 명확히 정리한 견적을 드립니다.</p></li>
+          <li class="reveal"><span class="step-num">03</span><h3 data-i18n="svc.2.t">설치 · 시운전</h3><p data-i18n="sv.p3">배선과 설치, 정전 전환 테스트를 포함한 시운전 후 운영 방법을 안내합니다.</p></li>
+          <li class="reveal"><span class="step-num">04</span><h3 data-i18n="sv.p4.t">사후 관리</h3><p data-i18n="sv.p4">정기 점검과 배터리 교체, 장애 대응으로 장비를 계속 관리합니다.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 정기 점검 -->
+    <section class="section section-tint" id="inspection">
+      <div class="container detail-layout">
+        <div class="detail-media reveal">
+          <img src="../images/service.jpg" data-i18n-attr="alt:svc.alt" alt="전기 제어반을 측정기로 점검하는 모습" loading="lazy" width="1200" height="900">
+        </div>
+        <div class="detail-body reveal">
+          <span class="tag">INSPECTION</span>
+          <h2 data-i18n="mega.services.s2">정기 점검</h2>
+          <p class="lead" data-i18n="sv.ins.lead">UPS는 평소에는 문제가 없어 보여도, 정작 정전이 났을 때 동작하지 않는 경우가 많습니다. 정기 점검으로 문제를 미리 찾아냅니다.</p>
+          <h3 data-i18n="sv.ins.items">주요 점검 항목</h3>
+          <ul class="check-list two">
+            <li data-i18n="sv.ins.1">배터리 전압 · 상태</li>
+            <li data-i18n="sv.ins.2">충전 상태 · 충전 회로</li>
+            <li data-i18n="sv.ins.3">입력 · 출력 전압</li>
+            <li data-i18n="sv.ins.4">부하율 · 용량 여유</li>
+            <li data-i18n="sv.ins.5">냉각 팬 · 내부 온도</li>
+            <li data-i18n="sv.ins.6">이벤트 · 알람 기록</li>
+            <li data-i18n="sv.ins.7">결선 · 단자 상태</li>
+            <li data-i18n="sv.ins.8">설치 환경 (온도 · 먼지)</li>
+          </ul>
+          <p class="note" data-i18n="sv.ins.note">점검 후에는 장비 상태와 조치가 필요한 항목을 정리해 안내해 드립니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 배터리 교체 -->
+    <section class="section" id="battery">
+      <div class="container detail-layout reverse">
+        <div class="detail-media reveal">
+          <img src="../images/product-battery.jpg" data-i18n-attr="alt:products.bat.alt" alt="단자가 줄지어 있는 축전지 뱅크" loading="lazy" width="900" height="600">
+        </div>
+        <div class="detail-body reveal">
+          <span class="tag">BATTERY</span>
+          <h2 data-i18n="mega.services.s3">배터리 교체 · 폐배터리 처리</h2>
+          <p class="lead" data-i18n="sv.bat.lead">UPS 배터리는 소모품입니다. 사용 온도와 방전 횟수에 따라 수명이 줄어들며, 일반적으로 수년 주기로 교체가 필요합니다.</p>
+          <h3 data-i18n="sv.bat.signs">이런 증상이 있다면 교체를 검토하세요</h3>
+          <ul class="check-list warn">
+            <li data-i18n="sv.bat.s1">정전 시 백업 시간이 눈에 띄게 줄었다</li>
+            <li data-i18n="sv.bat.s2">배터리 교체 경고 또는 자가진단 실패 알람이 뜬다</li>
+            <li data-i18n="sv.bat.s3">배터리가 부풀었거나 누액 · 냄새가 있다</li>
+            <li data-i18n="sv.bat.s4">설치 후 오랫동안 배터리를 교체한 적이 없다</li>
+          </ul>
+          <h3 data-i18n="sv.bat.how">교체 진행 방식</h3>
+          <ol class="mini-steps">
+            <li data-i18n="sv.bat.h1">장비 모델 · 배터리 사양 확인</li>
+            <li data-i18n="sv.bat.h2">방문 교체 (가능한 경우 무중단 교체)</li>
+            <li data-i18n="sv.bat.h3">교체 후 충전 · 동작 확인</li>
+            <li data-i18n="sv.bat.h4">폐배터리 수거 · 처리</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 긴급 A/S -->
+    <section class="section section-dark" id="emergency">
+      <div class="container emergency">
+        <div class="section-head left reveal">
+          <p class="eyebrow">EMERGENCY</p>
+          <h2 data-i18n="mega.services.s4">긴급 A/S 출동</h2>
+          <p data-i18n="sv.em.desc">장비 알람, 정전 후 미복구, 이상 소음이나 냄새 등 장애가 발생하면 바로 연락 주세요.</p>
+          <a href="tel:0314772701" class="btn btn-light emergency-tel"><span data-i18n="sv.em.call">전화 접수</span>&nbsp;031-477-2701</a>
+        </div>
+        <div class="emergency-card reveal">
+          <h3 data-i18n="sv.em.prep">접수 시 알려주시면 빠릅니다</h3>
+          <ul class="check-list">
+            <li data-i18n="sv.em.1">장비 제조사 · 모델명 (장비 라벨 사진이면 더 좋습니다)</li>
+            <li data-i18n="sv.em.2">증상 · 알람 내용, 발생 시점</li>
+            <li data-i18n="sv.em.3">설치 장소 주소</li>
+            <li data-i18n="sv.em.4">현장 담당자 연락처</li>
+          </ul>
+          <p class="note" data-i18n="sv.em.safety">연기 · 타는 냄새가 나는 경우 장비 전원을 차단하고 가까이 가지 마세요.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/layout.js" data-part="footer"></script>
+  <script src="../js/lang/en.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
