@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-label="서버랙과 UPS 설비 일러스트">
+  <defs>
+    <linearGradient id="rack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b5aa6"/>
+      <stop offset="1" stop-color="#0b2f5e"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f3a72"/>
+      <stop offset="1" stop-color="#174d92"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fa8ff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#5fa8ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#5fa8ff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#5fa8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="320" cy="300" rx="300" ry="220" fill="url(#glow)"/>
+  <path d="M40 440 L600 440 L640 520 L0 520 Z" fill="url(#floor)"/>
+  <g stroke="#5fa8ff" stroke-opacity=".25">
+    <line x1="80" y1="440" x2="40" y2="520"/><line x1="200" y1="440" x2="180" y2="520"/>
+    <line x1="320" y1="440" x2="320" y2="520"/><line x1="440" y1="440" x2="460" y2="520"/>
+    <line x1="560" y1="440" x2="600" y2="520"/>
+  </g>
+  <!-- racks -->
+  <g>
+    <rect x="70" y="110" width="130" height="330" rx="6" fill="url(#rack)"/>
+    <rect x="82" y="124" width="106" height="302" rx="3" fill="url(#face)"/>
+    <g fill="#0a2a55">
+      <rect x="90" y="134" width="90" height="22" rx="2"/><rect x="90" y="162" width="90" height="22" rx="2"/>
+      <rect x="90" y="190" width="90" height="22" rx="2"/><rect x="90" y="218" width="90" height="22" rx="2"/>
+      <rect x="90" y="246" width="90" height="22" rx="2"/><rect x="90" y="274" width="90" height="22" rx="2"/>
+      <rect x="90" y="302" width="90" height="22" rx="2"/><rect x="90" y="330" width="90" height="22" rx="2"/>
+      <rect x="90" y="358" width="90" height="22" rx="2"/><rect x="90" y="386" width="90" height="30" rx="2"/>
+    </g>
+    <g fill="#5fa8ff">
+      <circle cx="98" cy="145" r="2.5"/><circle cx="98" cy="173" r="2.5"/><circle cx="98" cy="201" r="2.5"/>
+      <circle cx="98" cy="229" r="2.5"/><circle cx="98" cy="257" r="2.5"/><circle cx="98" cy="285" r="2.5"/>
+      <circle cx="98" cy="313" r="2.5"/><circle cx="98" cy="341" r="2.5"/><circle cx="98" cy="369" r="2.5"/>
+    </g>
+    <g fill="#7ee0a6"><circle cx="106" cy="145" r="2.5"/><circle cx="106" cy="201" r="2.5"/><circle cx="106" cy="285" r="2.5"/><circle cx="106" cy="341" r="2.5"/></g>
+  </g>
+  <g>
+    <rect x="440" y="110" width="130" height="330" rx="6" fill="url(#rack)"/>
+    <rect x="452" y="124" width="106" height="302" rx="3" fill="url(#face)"/>
+    <g fill="#0a2a55">
+      <rect x="460" y="134" width="90" height="22" rx="2"/><rect x="460" y="162" width="90" height="22" rx="2"/>
+      <rect x="460" y="190" width="90" height="22" rx="2"/><rect x="460" y="218" width="90" height="22" rx="2"/>
+      <rect x="460" y="246" width="90" height="22" rx="2"/><rect x="460" y="274" width="90" height="22" rx="2"/>
+      <rect x="460" y="302" width="90" height="22" rx="2"/><rect x="460" y="330" width="90" height="22" rx="2"/>
+      <rect x="460" y="358" width="90" height="22" rx="2"/><rect x="460" y="386" width="90" height="30" rx="2"/>
+    </g>
+    <g fill="#5fa8ff">
+      <circle cx="468" cy="145" r="2.5"/><circle cx="468" cy="173" r="2.5"/><circle cx="468" cy="201" r="2.5"/>
+      <circle cx="468" cy="229" r="2.5"/><circle cx="468" cy="257" r="2.5"/><circle cx="468" cy="285" r="2.5"/>
+      <circle cx="468" cy="313" r="2.5"/><circle cx="468" cy="341" r="2.5"/><circle cx="468" cy="369" r="2.5"/>
+    </g>
+    <g fill="#7ee0a6"><circle cx="476" cy="173" r="2.5"/><circle cx="476" cy="229" r="2.5"/><circle cx="476" cy="313" r="2.5"/></g>
+  </g>
+  <!-- central UPS cabinet -->
+  <g>
+    <rect x="230" y="70" width="180" height="370" rx="10" fill="#f4f8fd"/>
+    <rect x="230" y="70" width="180" height="370" rx="10" fill="none" stroke="#c9daf0" stroke-width="2"/>
+    <rect x="252" y="96" width="136" height="74" rx="6" fill="#0b2f5e"/>
+    <polyline points="262,140 282,140 290,118 300,156 310,128 318,140 378,140" fill="none" stroke="#5fa8ff" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="262" y="104" width="40" height="6" rx="3" fill="#7ee0a6"/>
+    <g fill="#114a8f">
+      <rect x="252" y="186" width="136" height="6" rx="3" opacity=".25"/>
+      <rect x="252" y="200" width="136" height="6" rx="3" opacity=".25"/>
+      <rect x="252" y="214" width="136" height="6" rx="3" opacity=".25"/>
+    </g>
+    <g>
+      <rect x="252" y="240" width="62" height="180" rx="6" fill="#e3ecf8"/>
+      <rect x="326" y="240" width="62" height="180" rx="6" fill="#e3ecf8"/>
+      <g fill="#114a8f">
+        <rect x="262" y="252" width="42" height="34" rx="4"/><rect x="262" y="294" width="42" height="34" rx="4"/>
+        <rect x="262" y="336" width="42" height="34" rx="4"/><rect x="262" y="378" width="42" height="34" rx="4"/>
+        <rect x="336" y="252" width="42" height="34" rx="4"/><rect x="336" y="294" width="42" height="34" rx="4"/>
+        <rect x="336" y="336" width="42" height="34" rx="4"/><rect x="336" y="378" width="42" height="34" rx="4"/>
+      </g>
+      <g fill="#5fa8ff">
+        <rect x="276" y="258" width="14" height="4" rx="2"/><rect x="276" y="300" width="14" height="4" rx="2"/>
+        <rect x="276" y="342" width="14" height="4" rx="2"/><rect x="276" y="384" width="14" height="4" rx="2"/>
+        <rect x="350" y="258" width="14" height="4" rx="2"/><rect x="350" y="300" width="14" height="4" rx="2"/>
+        <rect x="350" y="342" width="14" height="4" rx="2"/><rect x="350" y="384" width="14" height="4" rx="2"/>
+      </g>
+    </g>
+  </g>
+  <!-- power lines -->
+  <g fill="none" stroke="#5fa8ff" stroke-width="2" stroke-dasharray="6 6" opacity=".8">
+    <path d="M230 300 C 215 300, 215 260, 200 260"/>
+    <path d="M410 300 C 425 300, 425 260, 440 260"/>
+  </g>
+  <g fill="#ffffff">
+    <path d="M318 20 l-22 36 h16 l-6 26 l24 -38 h-16 z" opacity=".9"/>
+  </g>
+</svg>
