@@ -10,6 +10,14 @@
   var items = document.querySelectorAll('.gnb-item.has-mega');
 
   function isMobile() { return window.innerWidth <= MOBILE_BP; }
+  function tr(key) { return window.I18N ? window.I18N.t(key) : key; }
+
+  // 언어가 바뀌면 메뉴 버튼 라벨도 맞춰준다
+  document.addEventListener('langchange', function () {
+    var open = gnb.classList.contains('is-open');
+    toggle.setAttribute('aria-label', tr(open ? 'menu.close' : 'menu.open'));
+  });
+  toggle.setAttribute('aria-label', tr('menu.open'));
 
   /* ---------- 헤더 스크롤 그림자 ---------- */
   function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 10); }
@@ -66,14 +74,14 @@
     dim.classList.add('is-active');
     document.body.classList.add('menu-open');
     toggle.setAttribute('aria-expanded', 'true');
-    toggle.setAttribute('aria-label', '메뉴 닫기');
+    toggle.setAttribute('aria-label', tr('menu.close'));
   }
   function closeMobileMenu() {
     gnb.classList.remove('is-open');
     dim.classList.remove('is-active');
     document.body.classList.remove('menu-open');
     toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', '메뉴 열기');
+    toggle.setAttribute('aria-label', tr('menu.open'));
   }
   toggle.addEventListener('click', function () {
     gnb.classList.contains('is-open') ? closeMobileMenu() : openMobileMenu();
@@ -156,10 +164,10 @@
       if (!ok) return;
 
       var data = new FormData(form);
-      var subject = '[홈페이지 문의] ' + data.get('type') + ' - ' + data.get('name');
-      var body = '이름/회사명: ' + data.get('name') + '\n' +
-                 '연락처: ' + data.get('phone') + '\n' +
-                 '문의 유형: ' + data.get('type') + '\n\n' +
+      var subject = tr('form.mail.subject') + ' ' + data.get('type') + ' - ' + data.get('name');
+      var body = tr('form.mail.name') + ': ' + data.get('name') + '\n' +
+                 tr('form.mail.phone') + ': ' + data.get('phone') + '\n' +
+                 tr('form.mail.type') + ': ' + data.get('type') + '\n\n' +
                  data.get('message');
       window.location.href = 'mailto:snow6768@naver.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);

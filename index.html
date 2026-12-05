@@ -10,16 +10,21 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">본문 바로가기</a>
+  <a class="skip-link" href="#main" data-i18n="skip">본문 바로가기</a>
 
   <!-- 상단 유틸리티 바 -->
   <div class="utility-bar">
     <div class="container utility-inner">
-      <p class="utility-msg">UPS · AVR · BATTERY 서비스 · 판매 전문</p>
+      <p class="utility-msg" data-i18n="util.msg">UPS · AVR · BATTERY 서비스 · 판매 전문</p>
       <ul class="utility-links">
-        <li><a href="#support">고객지원</a></li>
-        <li><a href="#contact">오시는 길</a></li>
-        <li><a href="tel:0314772701" class="utility-tel">대표 031-477-2701</a></li>
+        <li class="util-hide-sm"><a href="#support" data-i18n="util.support">고객지원</a></li>
+        <li class="util-hide-sm"><a href="#contact" data-i18n="util.location">오시는 길</a></li>
+        <li><a href="tel:0314772701" class="utility-tel"><span data-i18n="util.tel">대표</span> 031-477-2701</a></li>
+        <li class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">KOR</button>
+          <span aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </li>
       </ul>
     </div>
   </div>
@@ -27,138 +32,142 @@
   <!-- 헤더 / GNB -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="태일엔지니어링 홈">
+      <a href="#top" class="brand" data-i18n-attr="aria-label:brand.home" aria-label="태일엔지니어링 홈">
         <span class="brand-mark">T.I.ENG</span>
         <span class="brand-text">
-          <strong>태일엔지니어링</strong>
+          <strong data-i18n="brand.name">태일엔지니어링</strong>
           <small>TAEIL ENGINEERING</small>
         </span>
       </a>
 
-      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+      <nav class="gnb" id="gnb" data-i18n-attr="aria-label:nav.label" aria-label="주 메뉴">
         <ul class="gnb-list">
           <li class="gnb-item has-mega">
-            <button class="gnb-link" type="button" aria-expanded="false">제품</button>
+            <button class="gnb-link" type="button" aria-expanded="false" data-i18n="nav.products">제품</button>
             <div class="mega">
               <div class="container mega-inner">
                 <div class="mega-intro">
-                  <h3>제품</h3>
-                  <p>중요한 장비를 정전과 전압 변동으로부터 보호하는 전원 보호 솔루션.</p>
-                  <a href="#products" class="text-link">전체 제품 보기</a>
+                  <h3 data-i18n="nav.products">제품</h3>
+                  <p data-i18n="mega.products.desc">중요한 장비를 정전과 전압 변동으로부터 보호하는 전원 보호 솔루션.</p>
+                  <a href="#products" class="text-link" data-i18n="mega.products.link">전체 제품 보기</a>
                 </div>
                 <ul class="mega-col">
-                  <li class="mega-title">무정전 전원장치</li>
-                  <li><a href="#products" data-filter="ups">UPS (온라인 / 라인인터랙티브)</a></li>
-                  <li><a href="#products" data-filter="ups">랙마운트 UPS</a></li>
-                  <li><a href="#products" data-filter="ups">대용량 3상 UPS</a></li>
+                  <li class="mega-title" data-i18n="mega.products.c1">무정전 전원장치</li>
+                  <li><a href="#products" data-filter="ups" data-i18n="mega.products.ups1">UPS (온라인 / 라인인터랙티브)</a></li>
+                  <li><a href="#products" data-filter="ups" data-i18n="mega.products.ups2">랙마운트 UPS</a></li>
+                  <li><a href="#products" data-filter="ups" data-i18n="mega.products.ups3">대용량 3상 UPS</a></li>
                 </ul>
                 <ul class="mega-col">
-                  <li class="mega-title">전압 안정</li>
-                  <li><a href="#products" data-filter="avr">AVR 자동전압조정기</a></li>
-                  <li><a href="#products" data-filter="avr">정전압 장치</a></li>
+                  <li class="mega-title" data-i18n="mega.products.c2">전압 안정</li>
+                  <li><a href="#products" data-filter="avr" data-i18n="mega.products.avr1">AVR 자동전압조정기</a></li>
+                  <li><a href="#products" data-filter="avr" data-i18n="mega.products.avr2">정전압 장치</a></li>
                 </ul>
                 <ul class="mega-col">
-                  <li class="mega-title">배터리 · 액세서리</li>
-                  <li><a href="#products" data-filter="battery">UPS 교체용 배터리</a></li>
-                  <li><a href="#products" data-filter="battery">산업용 축전지</a></li>
-                  <li><a href="#products" data-filter="accessory">PDU · 서지보호기</a></li>
+                  <li class="mega-title" data-i18n="mega.products.c3">배터리 · 액세서리</li>
+                  <li><a href="#products" data-filter="battery" data-i18n="mega.products.bat1">UPS 교체용 배터리</a></li>
+                  <li><a href="#products" data-filter="battery" data-i18n="mega.products.bat2">산업용 축전지</a></li>
+                  <li><a href="#products" data-filter="accessory" data-i18n="mega.products.acc1">PDU · 서지보호기</a></li>
                 </ul>
               </div>
             </div>
           </li>
           <li class="gnb-item has-mega">
-            <button class="gnb-link" type="button" aria-expanded="false">솔루션</button>
+            <button class="gnb-link" type="button" aria-expanded="false" data-i18n="nav.solutions">솔루션</button>
             <div class="mega">
               <div class="container mega-inner">
                 <div class="mega-intro">
-                  <h3>솔루션</h3>
-                  <p>설치 환경과 부하 특성에 맞춘 전원 보호 구성을 제안합니다.</p>
-                  <a href="#solutions" class="text-link">솔루션 살펴보기</a>
+                  <h3 data-i18n="nav.solutions">솔루션</h3>
+                  <p data-i18n="mega.solutions.desc">설치 환경과 부하 특성에 맞춘 전원 보호 구성을 제안합니다.</p>
+                  <a href="#solutions" class="text-link" data-i18n="mega.solutions.link">솔루션 살펴보기</a>
                 </div>
                 <ul class="mega-col">
-                  <li class="mega-title">산업별</li>
-                  <li><a href="#solutions">데이터센터 · 서버실</a></li>
-                  <li><a href="#solutions">공장 · 산업설비</a></li>
+                  <li class="mega-title" data-i18n="mega.solutions.c1">산업별</li>
+                  <li><a href="#solutions" data-i18n="sol.dc.title">데이터센터 · 서버실</a></li>
+                  <li><a href="#solutions" data-i18n="sol.fac.title">공장 · 산업설비</a></li>
                 </ul>
                 <ul class="mega-col">
                   <li class="mega-title">&nbsp;</li>
-                  <li><a href="#solutions">의료 · 연구시설</a></li>
-                  <li><a href="#solutions">사무실 · 매장</a></li>
+                  <li><a href="#solutions" data-i18n="sol.med.title">의료 · 연구시설</a></li>
+                  <li><a href="#solutions" data-i18n="sol.off.title">사무실 · 매장</a></li>
                 </ul>
               </div>
             </div>
           </li>
           <li class="gnb-item has-mega">
-            <button class="gnb-link" type="button" aria-expanded="false">서비스</button>
+            <button class="gnb-link" type="button" aria-expanded="false" data-i18n="nav.services">서비스</button>
             <div class="mega">
               <div class="container mega-inner">
                 <div class="mega-intro">
-                  <h3>서비스</h3>
-                  <p>설치부터 점검, 배터리 교체, 긴급 출동까지 전 과정을 책임집니다.</p>
-                  <a href="#services" class="text-link">서비스 안내</a>
+                  <h3 data-i18n="nav.services">서비스</h3>
+                  <p data-i18n="mega.services.desc">설치부터 점검, 배터리 교체, 긴급 출동까지 전 과정을 책임집니다.</p>
+                  <a href="#services" class="text-link" data-i18n="mega.services.link">서비스 안내</a>
                 </div>
                 <ul class="mega-col">
-                  <li class="mega-title">설치 · 유지보수</li>
-                  <li><a href="#services">설치 · 시운전</a></li>
-                  <li><a href="#services">정기 점검</a></li>
+                  <li class="mega-title" data-i18n="mega.services.c1">설치 · 유지보수</li>
+                  <li><a href="#services" data-i18n="mega.services.s1">설치 · 시운전</a></li>
+                  <li><a href="#services" data-i18n="mega.services.s2">정기 점검</a></li>
                 </ul>
                 <ul class="mega-col">
-                  <li class="mega-title">교체 · 긴급 대응</li>
-                  <li><a href="#services">배터리 교체 · 폐배터리 처리</a></li>
-                  <li><a href="#services">긴급 A/S 출동</a></li>
+                  <li class="mega-title" data-i18n="mega.services.c2">교체 · 긴급 대응</li>
+                  <li><a href="#services" data-i18n="mega.services.s3">배터리 교체 · 폐배터리 처리</a></li>
+                  <li><a href="#services" data-i18n="mega.services.s4">긴급 A/S 출동</a></li>
                 </ul>
               </div>
             </div>
           </li>
           <li class="gnb-item has-mega">
-            <button class="gnb-link" type="button" aria-expanded="false">고객지원</button>
+            <button class="gnb-link" type="button" aria-expanded="false" data-i18n="nav.support">고객지원</button>
             <div class="mega">
               <div class="container mega-inner">
                 <div class="mega-intro">
-                  <h3>고객지원</h3>
-                  <p>제품 선정, 견적, 장애 문의를 빠르게 도와드립니다.</p>
-                  <a href="#support" class="text-link">고객지원 바로가기</a>
+                  <h3 data-i18n="nav.support">고객지원</h3>
+                  <p data-i18n="mega.support.desc">제품 선정, 견적, 장애 문의를 빠르게 도와드립니다.</p>
+                  <a href="#support" class="text-link" data-i18n="mega.support.link">고객지원 바로가기</a>
                 </div>
                 <ul class="mega-col">
-                  <li class="mega-title">문의</li>
-                  <li><a href="#contact">견적 · 구매 문의</a></li>
-                  <li><a href="#contact">A/S 접수</a></li>
+                  <li class="mega-title" data-i18n="mega.support.c1">문의</li>
+                  <li><a href="#contact" data-i18n="mega.support.s1">견적 · 구매 문의</a></li>
+                  <li><a href="#contact" data-i18n="mega.support.s2">A/S 접수</a></li>
                 </ul>
                 <ul class="mega-col">
-                  <li class="mega-title">도움말</li>
-                  <li><a href="#support">자주 묻는 질문</a></li>
-                  <li><a href="#support">배터리 교체 시기 확인</a></li>
+                  <li class="mega-title" data-i18n="mega.support.c2">도움말</li>
+                  <li><a href="#support" data-i18n="mega.support.s3">자주 묻는 질문</a></li>
+                  <li><a href="#support" data-i18n="mega.support.s4">배터리 교체 시기 확인</a></li>
                 </ul>
               </div>
             </div>
           </li>
           <li class="gnb-item has-mega">
-            <button class="gnb-link" type="button" aria-expanded="false">회사소개</button>
+            <button class="gnb-link" type="button" aria-expanded="false" data-i18n="nav.about">회사소개</button>
             <div class="mega">
               <div class="container mega-inner">
                 <div class="mega-intro">
-                  <h3>회사소개</h3>
-                  <p>안정적인 전력 환경을 만드는 전원 보호 전문 기업, 태일엔지니어링.</p>
-                  <a href="#about" class="text-link">회사소개 보기</a>
+                  <h3 data-i18n="nav.about">회사소개</h3>
+                  <p data-i18n="mega.about.desc">안정적인 전력 환경을 만드는 전원 보호 전문 기업, 태일엔지니어링.</p>
+                  <a href="#about" class="text-link" data-i18n="mega.about.link">회사소개 보기</a>
                 </div>
                 <ul class="mega-col">
-                  <li class="mega-title">태일엔지니어링</li>
-                  <li><a href="#about">인사말</a></li>
-                  <li><a href="#about">사업 영역</a></li>
-                  <li><a href="#contact">오시는 길</a></li>
+                  <li class="mega-title" data-i18n="brand.name">태일엔지니어링</li>
+                  <li><a href="#about" data-i18n="mega.about.s1">인사말</a></li>
+                  <li><a href="#about" data-i18n="mega.about.s2">사업 영역</a></li>
+                  <li><a href="#contact" data-i18n="util.location">오시는 길</a></li>
                 </ul>
               </div>
             </div>
           </li>
         </ul>
         <div class="gnb-mobile-cta">
-          <a href="#contact" class="btn btn-primary btn-block">견적 문의</a>
+          <div class="lang-switch lang-switch-mobile" role="group" aria-label="Language">
+            <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">한국어</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+          </div>
+          <a href="#contact" class="btn btn-primary btn-block" data-i18n="cta.quote">견적 문의</a>
           <a href="tel:0314772701" class="btn btn-outline btn-block">031-477-2701</a>
         </div>
       </nav>
 
       <div class="header-actions">
-        <a href="#contact" class="btn btn-primary btn-sm header-cta">견적 문의</a>
+        <a href="#contact" class="btn btn-primary btn-sm header-cta" data-i18n="cta.quote">견적 문의</a>
         <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-controls="gnb" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -174,37 +183,34 @@
       <div class="container hero-inner">
         <div class="hero-copy reveal">
           <p class="eyebrow">UPS · AVR · BATTERY</p>
-          <h1>멈추지 않는 전력,<br><span class="accent">태일엔지니어링</span>이 지킵니다</h1>
-          <p class="hero-desc">무정전 전원장치(UPS)와 자동전압조정기(AVR), 산업용 배터리의 판매부터 설치·점검·교체까지. 장비가 멈추지 않도록 전원의 처음과 끝을 책임집니다.</p>
+          <h1 data-i18n="hero.title">멈추지 않는 전력,<br><span class="accent">태일엔지니어링</span>이 지킵니다</h1>
+          <p class="hero-desc" data-i18n="hero.desc">무정전 전원장치(UPS)와 자동전압조정기(AVR), 산업용 배터리의 판매부터 설치·점검·교체까지. 장비가 멈추지 않도록 전원의 처음과 끝을 책임집니다.</p>
           <div class="hero-actions">
-            <a href="#products" class="btn btn-light">제품 살펴보기</a>
-            <a href="#contact" class="btn btn-ghost">견적 · A/S 문의</a>
+            <a href="#products" class="btn btn-light" data-i18n="hero.btn1">제품 살펴보기</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.btn2">견적 · A/S 문의</a>
           </div>
-        </div>
-        <div class="hero-visual reveal">
-          <img src="images/hero-datacenter.svg" alt="서버랙과 UPS 설비 일러스트" width="640" height="520">
         </div>
       </div>
     </section>
 
     <!-- 퀵 링크 -->
-    <section class="quick" aria-label="빠른 메뉴">
+    <section class="quick" data-i18n-attr="aria-label:quick.label" aria-label="빠른 메뉴">
       <div class="container quick-grid">
         <a href="#products" class="quick-item">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
-          <span><strong>제품 찾기</strong><small>UPS · AVR · 배터리</small></span>
+          <span><strong data-i18n="quick.1.t">제품 찾기</strong><small data-i18n="quick.1.d">UPS · AVR · 배터리</small></span>
         </a>
         <a href="#services" class="quick-item">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="12" height="12" rx="2"/><path d="M19 11v4M9 4v3M13 4v3"/></svg>
-          <span><strong>배터리 교체</strong><small>교체 시기 · 방문 교체</small></span>
+          <span><strong data-i18n="quick.2.t">배터리 교체</strong><small data-i18n="quick.2.d">교체 시기 · 방문 교체</small></span>
         </a>
         <a href="#contact" class="quick-item">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>
-          <span><strong>긴급 A/S</strong><small>장애 접수 · 출동</small></span>
+          <span><strong data-i18n="quick.3.t">긴급 A/S</strong><small data-i18n="quick.3.d">장애 접수 · 출동</small></span>
         </a>
         <a href="#contact" class="quick-item">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>
-          <span><strong>견적 문의</strong><small>현장 맞춤 구성 제안</small></span>
+          <span><strong data-i18n="quick.4.t">견적 문의</strong><small data-i18n="quick.4.d">현장 맞춤 구성 제안</small></span>
         </a>
       </div>
     </section>
@@ -214,73 +220,73 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">PRODUCTS</p>
-          <h2>현장에 맞는 전원 보호 제품</h2>
-          <p>소규모 사무실부터 데이터센터, 산업 현장까지 부하 용량과 환경에 맞는 제품을 공급합니다.</p>
+          <h2 data-i18n="products.title">현장에 맞는 전원 보호 제품</h2>
+          <p data-i18n="products.desc">소규모 사무실부터 데이터센터, 산업 현장까지 부하 용량과 환경에 맞는 제품을 공급합니다.</p>
         </div>
 
-        <div class="tabs" role="tablist" aria-label="제품 분류">
-          <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">전체</button>
+        <div class="tabs" role="tablist" data-i18n-attr="aria-label:products.tabs" aria-label="제품 분류">
+          <button class="tab is-active" role="tab" aria-selected="true" data-filter="all" data-i18n="products.all">전체</button>
           <button class="tab" role="tab" aria-selected="false" data-filter="ups">UPS</button>
           <button class="tab" role="tab" aria-selected="false" data-filter="avr">AVR</button>
-          <button class="tab" role="tab" aria-selected="false" data-filter="battery">배터리</button>
-          <button class="tab" role="tab" aria-selected="false" data-filter="accessory">액세서리</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="battery" data-i18n="products.tab.battery">배터리</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="accessory" data-i18n="products.tab.accessory">액세서리</button>
         </div>
 
         <div class="product-grid">
           <article class="product-card reveal" data-category="ups">
-            <div class="product-thumb"><img src="images/product-ups.svg" alt="UPS 장비 일러스트" loading="lazy"></div>
+            <div class="product-thumb"><img src="images/product-ups.jpg" data-i18n-attr="alt:products.ups.alt" alt="전력 설비 캐비닛이 늘어선 설비실" loading="lazy" width="900" height="518"></div>
             <div class="product-body">
               <span class="tag">UPS</span>
-              <h3>무정전 전원장치 (UPS)</h3>
-              <p>정전·순간정전 시에도 끊김 없이 전원을 공급해 서버, 네트워크, 제어 장비를 보호합니다.</p>
+              <h3 data-i18n="products.ups.title">무정전 전원장치 (UPS)</h3>
+              <p data-i18n="products.ups.desc">정전·순간정전 시에도 끊김 없이 전원을 공급해 서버, 네트워크, 제어 장비를 보호합니다.</p>
               <ul class="spec">
-                <li>온라인 · 라인인터랙티브 방식</li>
-                <li>타워형 / 랙마운트형</li>
-                <li>단상 · 3상 대용량</li>
+                <li data-i18n="products.ups.s1">온라인 · 라인인터랙티브 방식</li>
+                <li data-i18n="products.ups.s2">타워형 / 랙마운트형</li>
+                <li data-i18n="products.ups.s3">단상 · 3상 대용량</li>
               </ul>
-              <a href="#contact" class="text-link">견적 문의</a>
+              <a href="#contact" class="text-link" data-i18n="cta.quote">견적 문의</a>
             </div>
           </article>
           <article class="product-card reveal" data-category="avr">
-            <div class="product-thumb"><img src="images/product-avr.svg" alt="AVR 자동전압조정기 일러스트" loading="lazy"></div>
+            <div class="product-thumb"><img src="images/product-avr.jpg" data-i18n-attr="alt:products.avr.alt" alt="전압 제어 장치가 설치된 전기 제어반" loading="lazy" width="900" height="600"></div>
             <div class="product-body">
               <span class="tag">AVR</span>
-              <h3>자동전압조정기 (AVR)</h3>
-              <p>입력 전압이 흔들려도 일정한 출력 전압을 유지해 정밀 장비의 오작동과 수명 저하를 막습니다.</p>
+              <h3 data-i18n="products.avr.title">자동전압조정기 (AVR)</h3>
+              <p data-i18n="products.avr.desc">입력 전압이 흔들려도 일정한 출력 전압을 유지해 정밀 장비의 오작동과 수명 저하를 막습니다.</p>
               <ul class="spec">
-                <li>전압 변동 자동 보정</li>
-                <li>정밀 · 계측 · 의료 장비용</li>
-                <li>용량별 맞춤 구성</li>
+                <li data-i18n="products.avr.s1">전압 변동 자동 보정</li>
+                <li data-i18n="products.avr.s2">정밀 · 계측 · 의료 장비용</li>
+                <li data-i18n="products.avr.s3">용량별 맞춤 구성</li>
               </ul>
-              <a href="#contact" class="text-link">견적 문의</a>
+              <a href="#contact" class="text-link" data-i18n="cta.quote">견적 문의</a>
             </div>
           </article>
           <article class="product-card reveal" data-category="battery">
-            <div class="product-thumb"><img src="images/product-battery.svg" alt="산업용 배터리 일러스트" loading="lazy"></div>
+            <div class="product-thumb"><img src="images/product-battery.jpg" data-i18n-attr="alt:products.bat.alt" alt="단자가 줄지어 있는 축전지 뱅크" loading="lazy" width="900" height="600"></div>
             <div class="product-body">
               <span class="tag">BATTERY</span>
-              <h3>UPS · 산업용 배터리</h3>
-              <p>UPS 교체용 배터리와 산업용 축전지를 공급하고, 방문 교체와 폐배터리 처리까지 함께 진행합니다.</p>
+              <h3 data-i18n="products.bat.title">UPS · 산업용 배터리</h3>
+              <p data-i18n="products.bat.desc">UPS 교체용 배터리와 산업용 축전지를 공급하고, 방문 교체와 폐배터리 처리까지 함께 진행합니다.</p>
               <ul class="spec">
-                <li>UPS 교체용 밀폐형 배터리</li>
-                <li>산업용 축전지</li>
-                <li>방문 교체 · 폐배터리 수거</li>
+                <li data-i18n="products.bat.s1">UPS 교체용 밀폐형 배터리</li>
+                <li data-i18n="products.bat.s2">산업용 축전지</li>
+                <li data-i18n="products.bat.s3">방문 교체 · 폐배터리 수거</li>
               </ul>
-              <a href="#contact" class="text-link">견적 문의</a>
+              <a href="#contact" class="text-link" data-i18n="cta.quote">견적 문의</a>
             </div>
           </article>
           <article class="product-card reveal" data-category="accessory">
-            <div class="product-thumb"><img src="images/product-accessory.svg" alt="PDU와 서지보호기 일러스트" loading="lazy"></div>
+            <div class="product-thumb"><img src="images/product-accessory.jpg" data-i18n-attr="alt:products.acc.alt" alt="여러 장비가 연결된 멀티탭" loading="lazy" width="900" height="600"></div>
             <div class="product-body">
               <span class="tag">ACCESSORY</span>
-              <h3>PDU · 서지보호기</h3>
-              <p>랙 전원 분배와 낙뢰·서지 보호로 전원 계통 전체의 안정성을 높입니다.</p>
+              <h3 data-i18n="products.acc.title">PDU · 서지보호기</h3>
+              <p data-i18n="products.acc.desc">랙 전원 분배와 낙뢰·서지 보호로 전원 계통 전체의 안정성을 높입니다.</p>
               <ul class="spec">
-                <li>랙 PDU</li>
-                <li>서지 보호기 (SPD)</li>
-                <li>전원 케이블 · 부속</li>
+                <li data-i18n="products.acc.s1">랙 PDU</li>
+                <li data-i18n="products.acc.s2">서지 보호기 (SPD)</li>
+                <li data-i18n="products.acc.s3">전원 케이블 · 부속</li>
               </ul>
-              <a href="#contact" class="text-link">견적 문의</a>
+              <a href="#contact" class="text-link" data-i18n="cta.quote">견적 문의</a>
             </div>
           </article>
         </div>
@@ -292,29 +298,37 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">SOLUTIONS</p>
-          <h2>산업별 전원 보호 솔루션</h2>
-          <p>설치 환경과 부하 특성을 분석해 꼭 필요한 만큼의 구성을 제안합니다.</p>
+          <h2 data-i18n="sol.title">산업별 전원 보호 솔루션</h2>
+          <p data-i18n="sol.desc">설치 환경과 부하 특성을 분석해 꼭 필요한 만큼의 구성을 제안합니다.</p>
         </div>
         <div class="solution-grid">
           <article class="solution-card reveal">
-            <div class="solution-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><rect x="4" y="11" width="16" height="6" rx="1"/><path d="M8 6h.01M8 14h.01M8 21h8"/></svg></div>
-            <h3>데이터센터 · 서버실</h3>
-            <p>서버와 네트워크 장비의 무중단 운영을 위한 UPS 이중화, 랙 PDU 구성.</p>
+            <div class="solution-img"><img src="images/sol-datacenter.jpg" alt="" loading="lazy" width="800" height="449"></div>
+            <div class="solution-body">
+              <h3 data-i18n="sol.dc.title">데이터센터 · 서버실</h3>
+              <p data-i18n="sol.dc.desc">서버와 네트워크 장비의 무중단 운영을 위한 UPS 이중화, 랙 PDU 구성.</p>
+            </div>
           </article>
           <article class="solution-card reveal">
-            <div class="solution-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l6 4V10l6 4V6l6 4v11z"/></svg></div>
-            <h3>공장 · 산업설비</h3>
-            <p>생산 라인과 제어 설비를 전압 변동, 순간정전으로부터 보호하는 대용량 UPS · AVR.</p>
+            <div class="solution-img"><img src="images/sol-factory.jpg" alt="" loading="lazy" width="800" height="534"></div>
+            <div class="solution-body">
+              <h3 data-i18n="sol.fac.title">공장 · 산업설비</h3>
+              <p data-i18n="sol.fac.desc">생산 라인과 제어 설비를 전압 변동, 순간정전으로부터 보호하는 대용량 UPS · AVR.</p>
+            </div>
           </article>
           <article class="solution-card reveal">
-            <div class="solution-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M4 12h16"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg></div>
-            <h3>의료 · 연구시설</h3>
-            <p>정밀 의료·계측 장비에 깨끗하고 안정적인 전원을 공급하는 정전압 솔루션.</p>
+            <div class="solution-img"><img src="images/sol-medical.jpg" alt="" loading="lazy" width="800" height="450"></div>
+            <div class="solution-body">
+              <h3 data-i18n="sol.med.title">의료 · 연구시설</h3>
+              <p data-i18n="sol.med.desc">정밀 의료·계측 장비에 깨끗하고 안정적인 전원을 공급하는 정전압 솔루션.</p>
+            </div>
           </article>
           <article class="solution-card reveal">
-            <div class="solution-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg></div>
-            <h3>사무실 · 매장</h3>
-            <p>PC, POS, CCTV 등 업무 장비를 위한 소형 UPS와 서지 보호 구성.</p>
+            <div class="solution-img"><img src="images/sol-office.jpg" alt="" loading="lazy" width="800" height="533"></div>
+            <div class="solution-body">
+              <h3 data-i18n="sol.off.title">사무실 · 매장</h3>
+              <p data-i18n="sol.off.desc">PC, POS, CCTV 등 업무 장비를 위한 소형 UPS와 서지 보호 구성.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -324,30 +338,30 @@
     <section class="section" id="services">
       <div class="container service-layout">
         <div class="service-visual reveal">
-          <img src="images/service-engineer.svg" alt="전력설비 점검 일러스트" loading="lazy">
+          <img src="images/service.jpg" data-i18n-attr="alt:svc.alt" alt="전기 제어반을 측정기로 점검하는 모습" loading="lazy" width="1200" height="900">
         </div>
         <div class="service-content">
           <div class="section-head left reveal">
             <p class="eyebrow">SERVICE</p>
-            <h2>설치부터 유지보수까지,<br>한 곳에서 책임집니다</h2>
-            <p>판매로 끝나지 않습니다. 장비가 수명을 다할 때까지 전원 설비를 관리합니다.</p>
+            <h2 data-i18n="svc.title">설치부터 유지보수까지,<br>한 곳에서 책임집니다</h2>
+            <p data-i18n="svc.desc">판매로 끝나지 않습니다. 장비가 수명을 다할 때까지 전원 설비를 관리합니다.</p>
           </div>
           <ol class="service-steps">
             <li class="reveal">
               <span class="step-num">01</span>
-              <div><h3>현장 진단 · 설계</h3><p>부하 용량과 설치 환경을 확인하고 최적의 장비와 구성을 제안합니다.</p></div>
+              <div><h3 data-i18n="svc.1.t">현장 진단 · 설계</h3><p data-i18n="svc.1.d">부하 용량과 설치 환경을 확인하고 최적의 장비와 구성을 제안합니다.</p></div>
             </li>
             <li class="reveal">
               <span class="step-num">02</span>
-              <div><h3>설치 · 시운전</h3><p>배선, 설치, 시운전과 운영 교육까지 마무리합니다.</p></div>
+              <div><h3 data-i18n="svc.2.t">설치 · 시운전</h3><p data-i18n="svc.2.d">배선, 설치, 시운전과 운영 교육까지 마무리합니다.</p></div>
             </li>
             <li class="reveal">
               <span class="step-num">03</span>
-              <div><h3>정기 점검</h3><p>배터리 상태, 부하율, 동작 이력을 점검해 장애를 미리 예방합니다.</p></div>
+              <div><h3 data-i18n="svc.3.t">정기 점검</h3><p data-i18n="svc.3.d">배터리 상태, 부하율, 동작 이력을 점검해 장애를 미리 예방합니다.</p></div>
             </li>
             <li class="reveal">
               <span class="step-num">04</span>
-              <div><h3>배터리 교체 · 긴급 A/S</h3><p>노후 배터리 교체와 폐배터리 처리, 장애 발생 시 신속하게 출동합니다.</p></div>
+              <div><h3 data-i18n="svc.4.t">배터리 교체 · 긴급 A/S</h3><p data-i18n="svc.4.d">노후 배터리 교체와 폐배터리 처리, 장애 발생 시 신속하게 출동합니다.</p></div>
             </li>
           </ol>
         </div>
@@ -358,10 +372,10 @@
     <section class="cta-band">
       <div class="container cta-inner reveal">
         <div>
-          <h2>UPS 배터리, 교체 시기가 지나지 않았나요?</h2>
-          <p>UPS 배터리는 사용 환경에 따라 성능이 떨어집니다. 정전 순간 동작하지 않는 일이 없도록 지금 점검을 받아보세요.</p>
+          <h2 data-i18n="band.title">UPS 배터리, 교체 시기가 지나지 않았나요?</h2>
+          <p data-i18n="band.desc">UPS 배터리는 사용 환경에 따라 성능이 떨어집니다. 정전 순간 동작하지 않는 일이 없도록 지금 점검을 받아보세요.</p>
         </div>
-        <a href="#contact" class="btn btn-light">점검 신청하기</a>
+        <a href="#contact" class="btn btn-light" data-i18n="band.btn">점검 신청하기</a>
       </div>
     </section>
 
@@ -370,30 +384,30 @@
       <div class="container support-layout">
         <div class="section-head left reveal">
           <p class="eyebrow">SUPPORT</p>
-          <h2>자주 묻는 질문</h2>
-          <p>찾으시는 답이 없다면 언제든 전화나 이메일로 문의해 주세요.</p>
-          <a href="#contact" class="btn btn-primary">문의하기</a>
+          <h2 data-i18n="faq.title">자주 묻는 질문</h2>
+          <p data-i18n="faq.desc">찾으시는 답이 없다면 언제든 전화나 이메일로 문의해 주세요.</p>
+          <a href="#contact" class="btn btn-primary" data-i18n="faq.btn">문의하기</a>
         </div>
         <div class="faq">
           <details class="faq-item">
-            <summary>UPS와 AVR은 어떤 차이가 있나요?</summary>
-            <div class="faq-body"><p>UPS는 정전 시 배터리로 전원을 계속 공급하는 장비이고, AVR은 입력 전압이 흔들릴 때 출력 전압을 일정하게 유지하는 장비입니다. 정전 대비가 필요하면 UPS, 전압 품질이 문제라면 AVR이 적합하며 현장에 따라 함께 구성하기도 합니다.</p></div>
+            <summary data-i18n="faq.1.q">UPS와 AVR은 어떤 차이가 있나요?</summary>
+            <div class="faq-body"><p data-i18n="faq.1.a">UPS는 정전 시 배터리로 전원을 계속 공급하는 장비이고, AVR은 입력 전압이 흔들릴 때 출력 전압을 일정하게 유지하는 장비입니다. 정전 대비가 필요하면 UPS, 전압 품질이 문제라면 AVR이 적합하며 현장에 따라 함께 구성하기도 합니다.</p></div>
           </details>
           <details class="faq-item">
-            <summary>UPS 배터리는 언제 교체해야 하나요?</summary>
-            <div class="faq-body"><p>사용 온도와 방전 횟수에 따라 수명이 달라집니다. 백업 시간이 눈에 띄게 줄었거나 배터리 경고가 표시된다면 점검을 권장합니다. 방문 점검 후 교체 시기를 안내해 드립니다.</p></div>
+            <summary data-i18n="faq.2.q">UPS 배터리는 언제 교체해야 하나요?</summary>
+            <div class="faq-body"><p data-i18n="faq.2.a">사용 온도와 방전 횟수에 따라 수명이 달라집니다. 백업 시간이 눈에 띄게 줄었거나 배터리 경고가 표시된다면 점검을 권장합니다. 방문 점검 후 교체 시기를 안내해 드립니다.</p></div>
           </details>
           <details class="faq-item">
-            <summary>필요한 UPS 용량은 어떻게 정하나요?</summary>
-            <div class="faq-body"><p>연결할 장비의 총 소비전력과 원하는 백업 시간을 기준으로 산정합니다. 장비 목록이나 현장 정보를 보내주시면 적정 용량과 구성을 제안해 드립니다.</p></div>
+            <summary data-i18n="faq.3.q">필요한 UPS 용량은 어떻게 정하나요?</summary>
+            <div class="faq-body"><p data-i18n="faq.3.a">연결할 장비의 총 소비전력과 원하는 백업 시간을 기준으로 산정합니다. 장비 목록이나 현장 정보를 보내주시면 적정 용량과 구성을 제안해 드립니다.</p></div>
           </details>
           <details class="faq-item">
-            <summary>설치와 사후 관리도 함께 되나요?</summary>
-            <div class="faq-body"><p>네. 판매부터 설치·시운전, 정기 점검, 배터리 교체, 긴급 A/S까지 직접 진행합니다.</p></div>
+            <summary data-i18n="faq.4.q">설치와 사후 관리도 함께 되나요?</summary>
+            <div class="faq-body"><p data-i18n="faq.4.a">네. 판매부터 설치·시운전, 정기 점검, 배터리 교체, 긴급 A/S까지 직접 진행합니다.</p></div>
           </details>
           <details class="faq-item">
-            <summary>기존에 사용하던 다른 업체 장비도 점검할 수 있나요?</summary>
-            <div class="faq-body"><p>가능합니다. 장비 모델과 사용 기간을 알려주시면 점검 및 배터리 교체 가능 여부를 확인해 드립니다.</p></div>
+            <summary data-i18n="faq.5.q">기존에 사용하던 다른 업체 장비도 점검할 수 있나요?</summary>
+            <div class="faq-body"><p data-i18n="faq.5.a">가능합니다. 장비 모델과 사용 기간을 알려주시면 점검 및 배터리 교체 가능 여부를 확인해 드립니다.</p></div>
           </details>
         </div>
       </div>
@@ -404,14 +418,14 @@
       <div class="container about-layout">
         <div class="section-head left reveal">
           <p class="eyebrow">ABOUT US</p>
-          <h2>안정적인 전력 환경을 만드는<br>전원 보호 전문 기업</h2>
+          <h2 data-i18n="about.title">안정적인 전력 환경을 만드는<br>전원 보호 전문 기업</h2>
         </div>
         <div class="about-text reveal">
-          <p>태일엔지니어링은 UPS, AVR, 배터리를 중심으로 전원 보호 장비의 판매와 서비스를 전문으로 하는 기업입니다. 정전과 전압 변동은 예고 없이 찾아옵니다. 우리는 고객의 장비가 어떤 순간에도 멈추지 않도록, 현장에 맞는 제품을 제안하고 설치 이후의 관리까지 책임지고 있습니다.</p>
+          <p data-i18n="about.desc">태일엔지니어링은 UPS, AVR, 배터리를 중심으로 전원 보호 장비의 판매와 서비스를 전문으로 하는 기업입니다. 정전과 전압 변동은 예고 없이 찾아옵니다. 우리는 고객의 장비가 어떤 순간에도 멈추지 않도록, 현장에 맞는 제품을 제안하고 설치 이후의 관리까지 책임지고 있습니다.</p>
           <ul class="value-list">
-            <li><strong>판매</strong><span>UPS · AVR · 배터리 · 액세서리</span></li>
-            <li><strong>시공</strong><span>현장 진단 · 설치 · 시운전</span></li>
-            <li><strong>서비스</strong><span>정기 점검 · 배터리 교체 · 긴급 A/S</span></li>
+            <li><strong data-i18n="about.v1.t">판매</strong><span data-i18n="about.v1.d">UPS · AVR · 배터리 · 액세서리</span></li>
+            <li><strong data-i18n="about.v2.t">시공</strong><span data-i18n="about.v2.d">현장 진단 · 설치 · 시운전</span></li>
+            <li><strong data-i18n="about.v3.t">서비스</strong><span data-i18n="about.v3.d">정기 점검 · 배터리 교체 · 긴급 A/S</span></li>
           </ul>
         </div>
       </div>
@@ -422,46 +436,46 @@
       <div class="container contact-layout">
         <div class="contact-info reveal">
           <p class="eyebrow">CONTACT</p>
-          <h2>견적 · A/S 문의</h2>
-          <p class="contact-lead">전화, 팩스, 이메일로 편하게 문의해 주세요.</p>
+          <h2 data-i18n="contact.title">견적 · A/S 문의</h2>
+          <p class="contact-lead" data-i18n="contact.lead">전화, 팩스, 이메일로 편하게 문의해 주세요.</p>
           <dl class="info-list">
-            <div><dt>주소</dt><dd>경기도 김포시 김포한강4로420번길 30<br>한강비즈나인지식산업센터 1119호</dd></div>
-            <div><dt>대표전화</dt><dd><a href="tel:0314772701">031-477-2701</a></dd></div>
-            <div><dt>팩스</dt><dd>031-477-2702</dd></div>
-            <div><dt>이메일</dt><dd><a href="mailto:snow6768@naver.com">snow6768@naver.com</a></dd></div>
+            <div><dt data-i18n="contact.addr">주소</dt><dd data-i18n="contact.addr.v">경기도 김포시 김포한강4로420번길 30<br>한강비즈나인지식산업센터 1119호</dd></div>
+            <div><dt data-i18n="contact.tel">대표전화</dt><dd><a href="tel:0314772701">031-477-2701</a></dd></div>
+            <div><dt data-i18n="contact.fax">팩스</dt><dd>031-477-2702</dd></div>
+            <div><dt data-i18n="contact.email">이메일</dt><dd><a href="mailto:snow6768@naver.com">snow6768@naver.com</a></dd></div>
           </dl>
-          <a class="btn btn-outline" href="https://map.naver.com/p/search/%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%954%EB%A1%9C420%EB%B2%88%EA%B8%B8%2030" target="_blank" rel="noopener">네이버 지도에서 보기</a>
+          <a class="btn btn-outline" href="https://map.naver.com/p/search/%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%954%EB%A1%9C420%EB%B2%88%EA%B8%B8%2030" target="_blank" rel="noopener" data-i18n="contact.map">네이버 지도에서 보기</a>
         </div>
 
         <form class="contact-form reveal" id="contactForm" novalidate>
-          <h3>온라인 문의</h3>
-          <p class="form-note">작성하신 내용으로 이메일 앱이 열립니다.</p>
+          <h3 data-i18n="form.title">온라인 문의</h3>
+          <p class="form-note" data-i18n="form.note">작성하신 내용으로 이메일 앱이 열립니다.</p>
           <div class="form-row">
-            <label for="f-name">이름 / 회사명 <span aria-hidden="true">*</span></label>
+            <label for="f-name"><span data-i18n="form.name">이름 / 회사명</span> <span aria-hidden="true">*</span></label>
             <input id="f-name" name="name" type="text" required autocomplete="organization">
           </div>
           <div class="form-row two">
             <div>
-              <label for="f-phone">연락처 <span aria-hidden="true">*</span></label>
+              <label for="f-phone"><span data-i18n="form.phone">연락처</span> <span aria-hidden="true">*</span></label>
               <input id="f-phone" name="phone" type="tel" required autocomplete="tel">
             </div>
             <div>
-              <label for="f-type">문의 유형</label>
+              <label for="f-type" data-i18n="form.type">문의 유형</label>
               <select id="f-type" name="type">
-                <option>견적 · 구매</option>
-                <option>A/S 접수</option>
-                <option>배터리 교체</option>
-                <option>정기 점검</option>
-                <option>기타</option>
+                <option data-i18n="form.type.1">견적 · 구매</option>
+                <option data-i18n="form.type.2">A/S 접수</option>
+                <option data-i18n="form.type.3">배터리 교체</option>
+                <option data-i18n="form.type.4">정기 점검</option>
+                <option data-i18n="form.type.5">기타</option>
               </select>
             </div>
           </div>
           <div class="form-row">
-            <label for="f-msg">문의 내용 <span aria-hidden="true">*</span></label>
-            <textarea id="f-msg" name="message" rows="5" required placeholder="장비 모델, 용량, 설치 장소 등을 적어주시면 더 빠르게 안내드립니다."></textarea>
+            <label for="f-msg"><span data-i18n="form.msg">문의 내용</span> <span aria-hidden="true">*</span></label>
+            <textarea id="f-msg" name="message" rows="5" required data-i18n-attr="placeholder:form.msg.ph" placeholder="장비 모델, 용량, 설치 장소 등을 적어주시면 더 빠르게 안내드립니다."></textarea>
           </div>
-          <p class="form-error" role="alert" hidden>필수 항목을 입력해 주세요.</p>
-          <button type="submit" class="btn btn-primary btn-block">문의 보내기</button>
+          <p class="form-error" role="alert" hidden data-i18n="form.error">필수 항목을 입력해 주세요.</p>
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">문의 보내기</button>
         </form>
       </div>
     </section>
@@ -471,27 +485,28 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <span class="brand-mark">T.I.ENG</span>
-        <p><strong>태일엔지니어링</strong> TAEIL ENGINEERING</p>
-        <p class="footer-sub">UPS &amp; AVR BATTERY 서비스 · 판매</p>
+        <p><strong data-i18n="brand.name">태일엔지니어링</strong> TAEIL ENGINEERING</p>
+        <p class="footer-sub" data-i18n="footer.sub">UPS &amp; AVR BATTERY 서비스 · 판매</p>
       </div>
       <ul class="footer-links">
-        <li><a href="#products">제품</a></li>
-        <li><a href="#solutions">솔루션</a></li>
-        <li><a href="#services">서비스</a></li>
-        <li><a href="#support">고객지원</a></li>
-        <li><a href="#about">회사소개</a></li>
+        <li><a href="#products" data-i18n="nav.products">제품</a></li>
+        <li><a href="#solutions" data-i18n="nav.solutions">솔루션</a></li>
+        <li><a href="#services" data-i18n="nav.services">서비스</a></li>
+        <li><a href="#support" data-i18n="nav.support">고객지원</a></li>
+        <li><a href="#about" data-i18n="nav.about">회사소개</a></li>
       </ul>
-      <address class="footer-info">
+      <address class="footer-info" data-i18n="footer.info">
         경기도 김포시 김포한강4로420번길 30 한강비즈나인지식산업센터 1119호<br>
         TEL 031-477-2701 · FAX 031-477-2702 · E-mail snow6768@naver.com
       </address>
     </div>
     <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> TAEIL ENGINEERING. All rights reserved.</p>
-      <a href="#top" class="to-top">맨 위로 ↑</a>
+      <p>© <span id="year">2026</span> TAEIL ENGINEERING. All rights reserved. <span class="credit" data-i18n="footer.credit">사진: Unsplash</span></p>
+      <a href="#top" class="to-top" data-i18n="footer.top">맨 위로 ↑</a>
     </div>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
