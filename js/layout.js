@@ -161,7 +161,7 @@
       '</address>' +
     '</div>' +
     '<div class="container footer-bottom">' +
-      '<p>© <span id="year">2026</span> TAEIL ENGINEERING. All rights reserved. <span class="credit" data-i18n="footer.credit">사진: Unsplash</span></p>' +
+      '<p>© <span id="year">2026</span> TAEIL ENGINEERING. All rights reserved. <a class="credit" href="' + R + 'html/credits.html" data-i18n="footer.credit">사진 출처</a></p>' +
       '<a href="#top" class="to-top" data-i18n="footer.top">맨 위로 ↑</a>' +
     '</div>' +
   '</footer>';

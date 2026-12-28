@@ -182,7 +182,7 @@ body.menu-open { overflow: hidden; }
 .hero { position: relative; overflow: hidden; background: var(--navy); color: #fff; }
 .hero-bg {
   position: absolute; inset: 0;
-  background: url("../images/hero.jpg") center 40% / cover no-repeat;
+  background: url("../images/photo-ups-row.jpg") center 40% / cover no-repeat;
 }
 .hero-bg::after {
   content: ""; position: absolute; inset: 0;
@@ -216,7 +216,7 @@ body.menu-open { overflow: hidden; }
 .section-tint { background: var(--blue-50); }
 .section-head { text-align: center; max-width: 720px; margin: 0 auto 56px; }
 .section-head.left { text-align: left; margin: 0 0 40px; }
-.section-head h2 { font-size: clamp(28px, 3.2vw, 42px); line-height: 1.3; font-weight: 800; letter-spacing: -.02em; margin-bottom: 16px; }
+.section-head h1, .section-head h2 { font-size: clamp(28px, 3.2vw, 42px); line-height: 1.3; font-weight: 800; letter-spacing: -.02em; margin-bottom: 16px; }
 .section-head p:not(.eyebrow) { color: var(--gray-500); font-size: 17px; }
 .section-head .btn { margin-top: 28px; }
 
@@ -326,7 +326,8 @@ body.menu-open { overflow: hidden; }
 .footer-links a { white-space: nowrap; }
 .footer-links a:hover, .to-top:hover { color: #fff; }
 .footer-info { line-height: 1.9; }
-.credit { margin-left: 10px; opacity: .6; }
+.credit { margin-left: 10px; opacity: .75; text-decoration: underline; text-underline-offset: 3px; }
+.credit:hover { opacity: 1; }
 .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 22px; padding-bottom: 28px; font-size: 13px; }
 
 /* =========================================================
@@ -790,3 +791,9 @@ a.product-card, a.solution-card { color: inherit; }
   .ft-field { padding: 8px 0 14px; }
   .spec-table th, .spec-table td { padding: 11px 12px; font-size: 15px; }
 }
+
+/* ---------- 사진 출처 ---------- */
+.credit-table { min-width: 760px; font-size: 15px; }
+.credit-table img { width: 120px; min-width: 120px; height: 80px; object-fit: cover; display: block; }
+.credit-table td { vertical-align: middle; }
+.credit-table a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }

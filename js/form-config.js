@@ -6,6 +6,6 @@
  * email     : 메일 앱으로 보낼 때 받는 주소
  */
 window.FORM_CONFIG = {
-  accessKey: '',
+  accessKey: 'ab93b772-946e-4436-8316-d1fe1744c4bc',
   email: 'snow6768@naver.com'
 };
