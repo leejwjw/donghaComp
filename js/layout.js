@@ -5,6 +5,8 @@
  *  - <body data-root="../" data-page="about"> : html/ 폴더 안의 하위 페이지
  *  - 헤더: <body> 바로 다음에 <script src=".../js/layout.js" data-part="header"></script>
  *  - 푸터: </main> 다음에    <script src=".../js/layout.js" data-part="footer"></script>
+ *  - 제품 페이지 전용: data-part="product-nav" (제품 탭), data-part="process" (진행 절차 5단계)
+ *  - 제품 탭에서 현재 페이지 표시는 <body data-sub="ups|apc|avr|fc|battery">
  * 메뉴 문구를 바꾸면 js/lang/en.js 의 같은 키도 함께 바꿔준다.
  */
 (function () {
@@ -23,7 +25,7 @@
   '<a class="skip-link" href="#main" data-i18n="skip">본문 바로가기</a>' +
   '<div class="utility-bar">' +
     '<div class="container utility-inner">' +
-      '<p class="utility-msg" data-i18n="util.msg">UPS · AVR · BATTERY 서비스 · 판매 전문</p>' +
+      '<p class="utility-msg" data-i18n="util.msg">UPS · AVR · 주파수 변환기 · 배터리 전문</p>' +
       '<ul class="utility-links">' +
         '<li class="util-hide-sm"><a href="' + R + 'html/support.html" data-i18n="util.support">고객지원</a></li>' +
         '<li class="util-hide-sm"><a href="' + R + 'html/about.html#location" data-i18n="util.location">오시는 길</a></li>' +
@@ -42,24 +44,41 @@
       '<nav class="gnb" id="gnb" data-i18n-attr="aria-label:nav.label" aria-label="주 메뉴">' +
         '<ul class="gnb-list">' +
 
+          mega('about', 'nav.about', '회사소개',
+            'mega.about.desc', '안정적인 전력 환경을 만드는 전원 보호 전문 기업, 태일엔지니어링.',
+            'html/about.html', 'mega.about.link', '회사소개 보기',
+            [
+              ['brand.name', '태일엔지니어링', [
+                ['mega.about.s1', '인사말', 'html/about.html#greeting'],
+                ['mega.about.s2', '사업 영역', 'html/about.html#business'],
+                ['util.location', '오시는 길', 'html/about.html#location']
+              ]]
+            ]) +
+
           mega('products', 'nav.products', '제품',
-            'mega.products.desc', '중요한 장비를 정전과 전압 변동으로부터 보호하는 전원 보호 솔루션.',
+            'mega.products.desc', '중요한 장비를 정전과 전압 변동으로부터 보호하는 전원 보호 제품.',
             'html/products.html', 'mega.products.link', '전체 제품 보기',
             [
-              ['mega.products.c1', '무정전 전원장치', [
-                ['mega.products.ups1', 'UPS (온라인 / 라인인터랙티브)', 'html/products.html#ups'],
-                ['mega.products.ups2', '랙마운트 UPS', 'html/products.html#ups'],
-                ['mega.products.ups3', '대용량 3상 UPS', 'html/products.html#ups'],
-                ['mega.products.guide', 'UPS 방식 비교', 'html/products.html#compare']
+              ['mega.products.c1', 'UPS 무정전전원장치', [
+                ['mega.products.p1', 'TIU-1000 <small>단상 중·소용량</small>', 'html/ups.html#tiu-1000'],
+                ['mega.products.p2', 'TIU-2000 <small>3상 입력 · 단상 출력</small>', 'html/ups.html#tiu-2000'],
+                ['mega.products.p3', 'TIU-3000 <small>3상 대용량</small>', 'html/ups.html#tiu-3000'],
+                ['mega.products.guide', 'UPS 방식 비교', 'html/ups.html#compare']
               ]],
-              ['mega.products.c2', '전압 안정', [
-                ['mega.products.avr1', 'AVR 자동전압조정기', 'html/products.html#avr'],
-                ['mega.products.avr2', '정전압 장치', 'html/products.html#avr']
+              ['mega.products.c2', 'APC by Schneider Electric', [
+                ['mega.products.a1', 'Smart-UPS SMT · SRT', 'html/apc.html#smt'],
+                ['mega.products.a2', 'Easy UPS 3S · 3M · Modular', 'html/apc.html#easy-3s'],
+                ['mega.products.a3', 'Galaxy VS · VL', 'html/apc.html#galaxy-vs']
               ]],
-              ['mega.products.c3', '배터리 · 액세서리', [
-                ['mega.products.bat1', 'UPS 교체용 배터리', 'html/products.html#battery'],
-                ['mega.products.bat2', '산업용 축전지', 'html/products.html#battery'],
-                ['mega.products.acc1', 'PDU · 서지보호기', 'html/products.html#accessory']
+              ['mega.products.c3', 'AVR · 주파수 변환기', [
+                ['mega.products.avr1', 'AVR 자동전압조정기', 'html/avr.html'],
+                ['mega.products.f1', 'TF-1000 <small>단상 출력</small>', 'html/frequency-converter.html#tf-1000'],
+                ['mega.products.f2', 'TF-3000 <small>3상 출력</small>', 'html/frequency-converter.html#tf-3000']
+              ]],
+              ['mega.products.c4', '산업용 배터리', [
+                ['bat.dk', '델코', 'html/battery.html#delkor'],
+                ['bat.sb', '세방전지', 'html/battery.html#sebang'],
+                ['bat.at', '아트라스비엑스', 'html/battery.html#atlasbx']
               ]]
             ]) +
 
@@ -75,44 +94,20 @@
               ]]
             ]) +
 
-          mega('services', 'nav.services', '서비스',
-            'mega.services.desc', '설치부터 점검, 배터리 교체, 긴급 출동까지 전 과정을 책임집니다.',
-            'html/services.html', 'mega.services.link', '서비스 안내',
-            [
-              ['mega.services.c1', '설치 · 유지보수', [
-                ['mega.services.s0', '서비스 절차', 'html/services.html#process'],
-                ['mega.services.s1', '설치 · 시운전', 'html/services.html#process'],
-                ['mega.services.s2', '정기 점검', 'html/services.html#inspection']
-              ]],
-              ['mega.services.c2', '교체 · 긴급 대응', [
-                ['mega.services.s3', '배터리 교체 · 폐배터리 처리', 'html/services.html#battery'],
-                ['mega.services.s4', '긴급 A/S 출동', 'html/services.html#emergency']
-              ]]
-            ]) +
-
           mega('support', 'nav.support', '고객지원',
-            'mega.support.desc', '제품 선정, 견적, 장애 문의를 빠르게 도와드립니다.',
+            'mega.support.desc', '견적과 A/S 신청부터 설치, 점검, 배터리 교체까지 도와드립니다.',
             'html/support.html', 'mega.support.link', '고객지원 바로가기',
             [
-              ['mega.support.c1', '문의', [
-                ['mega.support.s1', '견적 · 구매 문의', 'html/support.html#contact'],
-                ['mega.support.s2', 'A/S 접수', 'html/support.html#contact']
+              ['mega.support.c1', '문의 · 신청', [
+                ['mega.support.s1', '견적 문의', 'html/support.html#contact'],
+                ['mega.support.s2', 'A/S 신청', 'html/support.html#as'],
+                ['mega.support.s3', '자주 묻는 질문', 'html/support.html#faq']
               ]],
-              ['mega.support.c2', '도움말', [
-                ['mega.support.s3', '자주 묻는 질문', 'html/support.html#faq'],
-                ['mega.support.s4', '배터리 교체 시기 확인', 'html/services.html#battery']
-              ]]
-            ]) +
-
-          mega('about', 'nav.about', '회사소개',
-            'mega.about.desc', '안정적인 전력 환경을 만드는 전원 보호 전문 기업, 태일엔지니어링.',
-            'html/about.html', 'mega.about.link', '회사소개 보기',
-            [
-              ['brand.name', '태일엔지니어링', [
-                ['mega.about.s1', '인사말', 'html/about.html#greeting'],
-                ['mega.about.s2', '사업 영역', 'html/about.html#business'],
-                ['mega.about.s3', '일하는 방식', 'html/about.html#values'],
-                ['util.location', '오시는 길', 'html/about.html#location']
+              ['mega.support.c2', '서비스 안내', [
+                ['mega.services.s0', '진행 절차', 'html/support.html#process'],
+                ['mega.services.s2', '정기 점검', 'html/support.html#inspection'],
+                ['mega.services.s3', '배터리 교체 · 폐배터리 처리', 'html/support.html#battery'],
+                ['mega.services.s4', '긴급 A/S 출동', 'html/support.html#emergency']
               ]]
             ]) +
 
@@ -155,11 +150,10 @@
         '<p class="footer-sub" data-i18n="footer.sub">UPS &amp; AVR BATTERY 서비스 · 판매</p>' +
       '</div>' +
       '<ul class="footer-links">' +
+        '<li><a href="' + R + 'html/about.html" data-i18n="nav.about">회사소개</a></li>' +
         '<li><a href="' + R + 'html/products.html" data-i18n="nav.products">제품</a></li>' +
         '<li><a href="' + R + 'html/solutions.html" data-i18n="nav.solutions">솔루션</a></li>' +
-        '<li><a href="' + R + 'html/services.html" data-i18n="nav.services">서비스</a></li>' +
         '<li><a href="' + R + 'html/support.html" data-i18n="nav.support">고객지원</a></li>' +
-        '<li><a href="' + R + 'html/about.html" data-i18n="nav.about">회사소개</a></li>' +
       '</ul>' +
       '<address class="footer-info" data-i18n="footer.info">' +
         '경기도 김포시 김포한강4로420번길 30 한강비즈나인지식산업센터 1119호<br>' +
@@ -174,8 +168,10 @@
 
   function mega(name, key, label, descKey, desc, href, linkKey, linkText, cols) {
     var html = '<li class="gnb-item has-mega' + cur(name) + '">' +
-      '<button class="gnb-link" type="button" aria-expanded="false" data-i18n="' + key + '">' + label + '</button>' +
-      '<div class="mega"><div class="container mega-inner">' +
+      '<a class="gnb-link" href="' + R + href + '"' + (page === name ? ' aria-current="page"' : '') + ' data-i18n="' + key + '">' + label + '</a>' +
+      // 모바일에서만 보이는 하위 메뉴 펼침 버튼
+      '<button class="gnb-expand" type="button" aria-expanded="false" data-i18n-attr="aria-label:menu.sub" aria-label="하위 메뉴"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></button>' +
+      '<div class="mega"><div class="container mega-inner" style="--cols:' + cols.length + '">' +
         '<div class="mega-intro">' +
           '<h3 data-i18n="' + key + '">' + label + '</h3>' +
           '<p data-i18n="' + descKey + '">' + desc + '</p>' +
@@ -193,6 +189,46 @@
     return html + '</div></div></li>';
   }
 
+  /* ---------- 제품 페이지 탭 ---------- */
+  function productNav() {
+    var sub = document.body.getAttribute('data-sub') || '';
+    var tabs = [
+      ['ups', 'products.tab.ups', 'UPS', 'ups.html'],
+      ['apc', 'products.tab.apc', 'APC UPS', 'apc.html'],
+      ['avr', 'products.tab.avr', 'AVR', 'avr.html'],
+      ['fc', 'cat.fc', '주파수 변환기', 'frequency-converter.html'],
+      ['battery', 'products.tab.battery', '배터리', 'battery.html']
+    ];
+    return '<nav class="subnav" data-i18n-attr="aria-label:products.tab.label" aria-label="제품 종류"><div class="container subnav-inner">' +
+      tabs.map(function (t) {
+        return '<a href="' + R + 'html/' + t[3] + '"' + (t[0] === sub ? ' class="is-active" aria-current="page"' : '') +
+          ' data-i18n="' + t[1] + '">' + t[2] + '</a>';
+      }).join('') + '</div></nav>';
+  }
+
+  /* ---------- 진행 절차 5단계 (모든 제품 하단 / 고객지원) ---------- */
+  function processBlock() {
+    var steps = [
+      ['현장 실사 및 부하 용량 산출', '설치 공간과 전원 상태를 확인하고 연결할 장비의 부하 용량을 계산합니다.'],
+      ['사양 확정 및 도면 설계', '용량, 입 · 출력 전압, 백업 시간을 확정하고 도면을 설계합니다.'],
+      ['제품 제작 및 출하 전 부하 테스트', '확정한 사양으로 제작하고 부하 테스트를 마친 뒤 출하합니다.'],
+      ['현장 반입 · 설치 및 시운전', '반입과 설치, 배선을 진행하고 시운전으로 동작을 확인합니다.'],
+      ['정기 유지보수 (PM)', '정기 점검과 배터리 관리로 장비 상태를 계속 살핍니다.']
+    ];
+    return '<section class="section process-section" id="process"><div class="container">' +
+      '<div class="section-head left wide reveal">' +
+        '<p class="eyebrow">MADE TO ORDER</p>' +
+        '<h2 data-i18n="pc.title">모든 제품은 현장에 맞는 용량으로 제작합니다</h2>' +
+        '<p data-i18n="pc.desc">정해진 규격에 현장을 맞추지 않습니다. 요구하시는 용량과 전압, 백업 시간, 설치 공간에 맞춰 제작하고 아래 다섯 단계를 거쳐 공급합니다.</p>' +
+      '</div><ol class="process-grid">' +
+      steps.map(function (s, i) {
+        var n = i + 1;
+        return '<li class="reveal"><span class="step-num">0' + n + '</span><h3 data-i18n="pc.' + n + '.t">' + s[0] + '</h3><p data-i18n="pc.' + n + '.d">' + s[1] + '</p></li>';
+      }).join('') + '</ol></div></section>';
+  }
+
   if (part === 'header') script.insertAdjacentHTML('afterend', header);
   if (part === 'footer') script.insertAdjacentHTML('afterend', footer);
+  if (part === 'product-nav') script.insertAdjacentHTML('afterend', productNav());
+  if (part === 'process') script.insertAdjacentHTML('afterend', processBlock());
 })();

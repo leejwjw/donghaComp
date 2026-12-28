@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>고객지원 | 태일엔지니어링</title>
-  <meta name="description" content="자주 묻는 질문, 견적 · A/S 문의">
+  <meta name="description" content="견적 문의, A/S 신청, 설치 절차, 정기 점검, 배터리 교체 안내">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/style.css?v=20261228">
 </head>
 <body data-root="../" data-page="support" data-i18n-title="sup.page.meta">
-  <script src="../js/layout.js" data-part="header"></script>
+  <script src="../js/layout.js?v=20261228" data-part="header"></script>
 
   <main id="main">
     <section class="page-hero" style="--bg: url('../images/sol-office.jpg')">
@@ -18,24 +18,29 @@
         <nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html" data-i18n="crumb.home">홈</a><span aria-hidden="true">/</span><span data-i18n="nav.support">고객지원</span></nav>
         <p class="eyebrow">SUPPORT</p>
         <h1 data-i18n="sup.title">무엇을 도와드릴까요?</h1>
-        <p data-i18n="mega.support.desc">제품 선정, 견적, 장애 문의를 빠르게 도와드립니다.</p>
+        <p data-i18n="mega.support.desc">견적과 A/S 신청부터 설치, 점검, 배터리 교체까지 도와드립니다.</p>
       </div>
     </section>
 
     <nav class="subnav" aria-label="page sections">
       <div class="container subnav-inner">
-        <a href="#contact" data-i18n="sup.nav.contact">견적 · A/S 문의</a>
+        <a href="#contact" data-i18n="mega.support.s1">견적 문의</a>
+        <a href="#as" data-i18n="mega.support.s2">A/S 신청</a>
+        <a href="#process" data-i18n="mega.services.s0">진행 절차</a>
+        <a href="#inspection" data-i18n="mega.services.s2">정기 점검</a>
+        <a href="#battery" data-i18n="sup.nav.bat">배터리 교체</a>
+        <a href="#emergency" data-i18n="sup.nav.em">긴급 출동</a>
         <a href="#faq" data-i18n="mega.support.s3">자주 묻는 질문</a>
       </div>
     </nav>
 
-    <!-- 문의 -->
+    <!-- 견적 문의 -->
     <section class="section section-tint" id="contact">
-      <div class="container contact-layout">
+      <div class="container inquiry-layout">
         <div class="contact-info reveal">
-          <p class="eyebrow">CONTACT</p>
-          <h2 data-i18n="contact.title">견적 · A/S 문의</h2>
-          <p class="contact-lead" data-i18n="contact.lead">전화, 팩스, 이메일로 편하게 문의해 주세요.</p>
+          <p class="eyebrow">QUOTE</p>
+          <h2 data-i18n="mega.support.s1">견적 문의</h2>
+          <p class="contact-lead" data-i18n="sup.q.lead">용량을 모르셔도 괜찮습니다. 아는 항목만 적어 주시면 확인해서 제안해 드립니다.</p>
           <dl class="info-list">
             <div><dt data-i18n="contact.addr">주소</dt><dd data-i18n="contact.addr.v">경기도 김포시 김포한강4로420번길 30<br>한강비즈나인지식산업센터 1119호</dd></div>
             <div><dt data-i18n="contact.tel">대표전화</dt><dd><a href="tel:0314772701">031-477-2701</a></dd></div>
@@ -52,37 +57,171 @@
             </ul>
           </div>
         </div>
-
-        <form class="contact-form reveal" id="contactForm" novalidate>
-          <h3 data-i18n="form.title">온라인 문의</h3>
-          <p class="form-note" data-i18n="form.note">작성하신 내용으로 이메일 앱이 열립니다.</p>
-          <div class="form-row">
-            <label for="f-name"><span data-i18n="form.name">이름 / 회사명</span> <span aria-hidden="true">*</span></label>
-            <input id="f-name" name="name" type="text" required autocomplete="organization">
+        <div class="form-wrap reveal">
+        <form class="inquiry-form" id="quoteForm" data-inquiry="견적 문의" novalidate>
+          <p class="form-note" data-form-mode="online" data-i18n="f.mode.on" hidden>작성하신 내용이 담당자에게 바로 전달됩니다. * 표시는 필수 항목입니다.</p>
+          <p class="form-note" data-form-mode="mail" data-i18n="f.mode.mail">작성하신 내용으로 이메일 앱이 열립니다. * 표시는 필수 항목입니다.</p>
+          <div class="form-table">
+            <div class="ft-row"><label class="ft-label" for="q-co"><span data-i18n="f.co">상호</span> <em class="req" aria-hidden="true">*</em></label><div class="ft-field"><input id="q-co" name="상호" type="text" required autocomplete="organization" data-who></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-who"><span data-i18n="f.who">직책 / 담당자</span> <em class="req" aria-hidden="true">*</em></label><div class="ft-field"><input id="q-who" name="담당자" type="text" required autocomplete="name"></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-tel"><span data-i18n="f.tel">전화번호</span> <em class="req" aria-hidden="true">*</em></label><div class="ft-field"><input id="q-tel" name="전화번호" type="tel" required autocomplete="tel"></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-hp"><span data-i18n="f.hp">휴대폰</span></label><div class="ft-field"><input id="q-hp" name="휴대폰" type="tel"></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-em"><span data-i18n="f.em">이메일</span> <em class="req" aria-hidden="true">*</em></label><div class="ft-field"><input id="q-em" name="이메일" type="email" required autocomplete="email"></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-fax"><span data-i18n="f.fax">팩스번호</span></label><div class="ft-field"><input id="q-fax" name="팩스번호" type="tel"></div></div>
+            <div class="ft-row wide"><span class="ft-label" id="q-p-l"><span data-i18n="f.prod">제품 선택</span> <em class="req" aria-hidden="true">*</em></span><div class="ft-field"><div class="radio-row" role="radiogroup" aria-labelledby="q-p-l"><label class="radio" for="q-p-ups"><input type="radio" id="q-p-ups" name="제품" value="UPS" checked><span data-i18n="f.p.ups">UPS</span></label><label class="radio" for="q-p-avr"><input type="radio" id="q-p-avr" name="제품" value="AVR"><span data-i18n="f.p.avr">AVR</span></label><label class="radio" for="q-p-fc"><input type="radio" id="q-p-fc" name="제품" value="주파수 변환기"><span data-i18n="cat.fc">주파수 변환기</span></label><label class="radio" for="q-p-battery"><input type="radio" id="q-p-battery" name="제품" value="배터리"><span data-i18n="products.tab.battery">배터리</span></label><label class="radio" for="q-p-etc"><input type="radio" id="q-p-etc" name="제품" value="기타"><span data-i18n="f.etc">기타</span></label></div></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-iv"><span data-i18n="f.iv">입력 전압</span></label><div class="ft-field"><select id="q-iv" name="입력 전압" data-other="q-iv-o"><option value="" data-i18n="f.sel">선택</option><option value="단상 110V" data-i18n="f.v1">단상 110V</option><option value="단상 220V" data-i18n="f.v2">단상 220V</option><option value="3상 220V" data-i18n="f.v3">3상 220V</option><option value="3상 380V" data-i18n="f.v4">3상 380V</option><option value="3상 440V" data-i18n="f.v5">3상 440V</option><option value="기타" data-i18n="f.etc">기타</option></select><input id="q-iv-o" name="입력 전압 (직접 입력)" type="text" hidden data-i18n-attr="placeholder:f.other.ph;aria-label:f.other.ph" placeholder="직접 입력" aria-label="직접 입력"></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-ov"><span data-i18n="f.ov">출력 전압</span></label><div class="ft-field"><select id="q-ov" name="출력 전압" data-other="q-ov-o"><option value="" data-i18n="f.sel">선택</option><option value="단상 110V" data-i18n="f.v1">단상 110V</option><option value="단상 220V" data-i18n="f.v2">단상 220V</option><option value="3상 220V" data-i18n="f.v3">3상 220V</option><option value="3상 380V" data-i18n="f.v4">3상 380V</option><option value="3상 440V" data-i18n="f.v5">3상 440V</option><option value="기타" data-i18n="f.etc">기타</option></select><input id="q-ov-o" name="출력 전압 (직접 입력)" type="text" hidden data-i18n-attr="placeholder:f.other.ph;aria-label:f.other.ph" placeholder="직접 입력" aria-label="직접 입력"></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-cap"><span data-i18n="f.cap">정격 용량</span></label><div class="ft-field"><select id="q-cap" name="정격 용량" data-other="q-cap-o"><option value="" data-i18n="f.sel">선택</option><option value="1kVA">1kVA</option><option value="2kVA">2kVA</option><option value="3kVA">3kVA</option><option value="5kVA">5kVA</option><option value="6kVA">6kVA</option><option value="7.5kVA">7.5kVA</option><option value="10kVA">10kVA</option><option value="15kVA">15kVA</option><option value="20kVA">20kVA</option><option value="30kVA">30kVA</option><option value="40kVA">40kVA</option><option value="50kVA">50kVA</option><option value="60kVA">60kVA</option><option value="80kVA">80kVA</option><option value="100kVA">100kVA</option><option value="120kVA">120kVA</option><option value="160kVA">160kVA</option><option value="200kVA">200kVA</option><option value="기타" data-i18n="f.etc">기타</option></select><input id="q-cap-o" name="정격 용량 (직접 입력)" type="text" hidden data-i18n-attr="placeholder:f.other.ph;aria-label:f.other.ph" placeholder="직접 입력" aria-label="직접 입력"></div></div>
+            <div class="ft-row"><label class="ft-label" for="q-bk"><span data-i18n="f.bk">백업 시간</span></label><div class="ft-field"><select id="q-bk" name="백업 시간" data-other="q-bk-o"><option value="" data-i18n="f.sel">선택</option><option value="5분" data-i18n="f.m5">5분</option><option value="10분" data-i18n="f.m10">10분</option><option value="20분" data-i18n="f.m20">20분</option><option value="30분" data-i18n="f.m30">30분</option><option value="1시간" data-i18n="f.h1">1시간</option><option value="2시간" data-i18n="f.h2">2시간</option><option value="3시간" data-i18n="f.h3">3시간</option><option value="4시간" data-i18n="f.h4">4시간</option><option value="기타" data-i18n="f.etc">기타</option></select><input id="q-bk-o" name="백업 시간 (직접 입력)" type="text" hidden data-i18n-attr="placeholder:f.other.ph;aria-label:f.other.ph" placeholder="직접 입력" aria-label="직접 입력"></div></div>
+            <div class="ft-row wide"><label class="ft-label" for="q-msg"><span data-i18n="f.msg">기타 내용</span></label><div class="ft-field"><textarea id="q-msg" name="기타 내용" rows="6" data-i18n-attr="placeholder:f.msg.ph" placeholder="연결할 장비, 설치 장소, 희망 납기 등을 적어 주세요."></textarea></div></div>
           </div>
-          <div class="form-row two">
-            <div>
-              <label for="f-phone"><span data-i18n="form.phone">연락처</span> <span aria-hidden="true">*</span></label>
-              <input id="f-phone" name="phone" type="tel" required autocomplete="tel">
-            </div>
-            <div>
-              <label for="f-type" data-i18n="form.type">문의 유형</label>
-              <select id="f-type" name="type">
-                <option data-i18n="form.type.1">견적 · 구매</option>
-                <option data-i18n="form.type.2">A/S 접수</option>
-                <option data-i18n="form.type.3">배터리 교체</option>
-                <option data-i18n="form.type.4">정기 점검</option>
-                <option data-i18n="form.type.5">기타</option>
-              </select>
-            </div>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="consent">
+            <label class="check"><input type="checkbox" name="동의" value="동의" required><span data-i18n="f.agree">개인정보 수집 · 이용에 동의합니다.</span> <em class="req" aria-hidden="true">*</em></label>
+            <details><summary data-i18n="f.priv.t">내용 보기</summary>
+              <ul class="spec">
+                <li data-i18n="f.priv.1">이용 목적: 문의 답변, 견적 작성, 방문 서비스 진행</li>
+                <li data-i18n="f.priv.2">수집 항목: 상호 또는 성명, 담당자, 전화번호, 휴대폰, 팩스번호, 이메일, 설치 장소, 문의에 직접 적으신 내용</li>
+                <li data-i18n="f.priv.3">보관 기간: 문의 처리와 사후 상담에 필요한 기간만 보관한 뒤 삭제하며, 요청하시면 그 전에도 삭제합니다.</li>
+                <li data-form-mode="online" data-i18n="f.priv.4">전달 방법: 작성 내용은 해외 폼 전달 서비스인 Web3Forms를 거쳐 당사 이메일로 전달됩니다.</li>
+                <li data-i18n="f.priv.5">동의하지 않으실 수 있으며, 이 경우 온라인 접수가 되지 않습니다. 전화(031-477-2701)로도 문의하실 수 있습니다.</li>
+              </ul>
+            </details>
           </div>
-          <div class="form-row">
-            <label for="f-msg"><span data-i18n="form.msg">문의 내용</span> <span aria-hidden="true">*</span></label>
-            <textarea id="f-msg" name="message" rows="6" required data-i18n-attr="placeholder:form.msg.ph" placeholder="장비 모델, 용량, 설치 장소 등을 적어주시면 더 빠르게 안내드립니다."></textarea>
-          </div>
-          <p class="form-error" role="alert" hidden data-i18n="form.error">필수 항목을 입력해 주세요.</p>
-          <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">문의 보내기</button>
+          <p class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-submit"><span data-i18n="f.q.btn">견적 문의 보내기</span></button>
         </form>
+        <div class="form-done" tabindex="-1" hidden>
+          <h3 data-i18n="f.done.t">접수되었습니다</h3>
+          <p data-i18n="f.done.d">확인 후 연락드리겠습니다. 급한 문의는 031-477-2701로 전화해 주세요.</p>
+          <button type="button" class="btn btn-outline" data-i18n="f.done.b">다시 작성하기</button>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- A/S 신청 -->
+    <section class="section" id="as">
+      <div class="container inquiry-layout">
+        <div class="contact-info reveal">
+          <p class="eyebrow">SERVICE REQUEST</p>
+          <h2 data-i18n="mega.support.s2">A/S 신청</h2>
+          <p class="contact-lead" data-i18n="sup.as.lead">장비 상태를 알려 주시면 담당자가 확인 후 방문 일정을 잡아 드립니다. 급한 장애는 전화가 가장 빠릅니다.</p>
+          <a href="tel:0314772701" class="btn btn-outline"><span data-i18n="sv.em.call">전화 접수</span>&nbsp;031-477-2701</a>
+        </div>
+        <div class="form-wrap reveal">
+        <form class="inquiry-form" id="asForm" data-inquiry="A/S 신청" novalidate>
+          <p class="form-note" data-form-mode="online" data-i18n="f.mode.on" hidden>작성하신 내용이 담당자에게 바로 전달됩니다. * 표시는 필수 항목입니다.</p>
+          <p class="form-note" data-form-mode="mail" data-i18n="f.mode.mail">작성하신 내용으로 이메일 앱이 열립니다. * 표시는 필수 항목입니다.</p>
+          <div class="form-table">
+            <div class="ft-row"><label class="ft-label" for="a-co"><span data-i18n="f.a.co">상호 / 성명</span> <em class="req" aria-hidden="true">*</em></label><div class="ft-field"><input id="a-co" name="상호/성명" type="text" required autocomplete="organization" data-who></div></div>
+            <div class="ft-row"><label class="ft-label" for="a-tel"><span data-i18n="f.a.tel">연락처</span> <em class="req" aria-hidden="true">*</em></label><div class="ft-field"><input id="a-tel" name="연락처" type="tel" required autocomplete="tel"></div></div>
+            <div class="ft-row"><label class="ft-label" for="a-em"><span data-i18n="f.em">이메일</span></label><div class="ft-field"><input id="a-em" name="이메일" type="email" autocomplete="email"></div></div>
+            <div class="ft-row"><label class="ft-label" for="a-day"><span data-i18n="f.a.day">희망 방문일</span></label><div class="ft-field"><input id="a-day" name="희망 방문일" type="date"></div></div>
+            <div class="ft-row wide"><label class="ft-label" for="a-ad"><span data-i18n="f.a.ad">설치 장소</span> <em class="req" aria-hidden="true">*</em></label><div class="ft-field"><input id="a-ad" name="설치 장소" type="text" required autocomplete="street-address"></div></div>
+            <div class="ft-row wide"><span class="ft-label" id="a-p-l"><span data-i18n="f.a.p">제품 종류</span> <em class="req" aria-hidden="true">*</em></span><div class="ft-field"><div class="radio-row" role="radiogroup" aria-labelledby="a-p-l"><label class="radio" for="a-p-ups"><input type="radio" id="a-p-ups" name="제품" value="UPS" checked><span data-i18n="f.p.ups">UPS</span></label><label class="radio" for="a-p-avr"><input type="radio" id="a-p-avr" name="제품" value="AVR"><span data-i18n="f.p.avr">AVR</span></label><label class="radio" for="a-p-fc"><input type="radio" id="a-p-fc" name="제품" value="주파수 변환기"><span data-i18n="cat.fc">주파수 변환기</span></label><label class="radio" for="a-p-battery"><input type="radio" id="a-p-battery" name="제품" value="배터리"><span data-i18n="products.tab.battery">배터리</span></label><label class="radio" for="a-p-etc"><input type="radio" id="a-p-etc" name="제품" value="기타"><span data-i18n="f.etc">기타</span></label></div></div></div>
+            <div class="ft-row wide"><label class="ft-label" for="a-md"><span data-i18n="f.a.md">제조사 / 모델명</span></label><div class="ft-field"><input id="a-md" name="제조사/모델명" type="text"></div></div>
+            <div class="ft-row wide"><label class="ft-label" for="a-msg"><span data-i18n="f.a.sym">증상</span> <em class="req" aria-hidden="true">*</em></label><div class="ft-field"><textarea id="a-msg" name="증상" rows="5" required data-i18n-attr="placeholder:f.sym.ph" placeholder="알람 내용, 발생 시점, 현재 상태를 적어 주세요."></textarea></div></div>
+          </div>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="consent">
+            <label class="check"><input type="checkbox" name="동의" value="동의" required><span data-i18n="f.agree">개인정보 수집 · 이용에 동의합니다.</span> <em class="req" aria-hidden="true">*</em></label>
+            <details><summary data-i18n="f.priv.t">내용 보기</summary>
+              <ul class="spec">
+                <li data-i18n="f.priv.1">이용 목적: 문의 답변, 견적 작성, 방문 서비스 진행</li>
+                <li data-i18n="f.priv.2">수집 항목: 상호 또는 성명, 담당자, 전화번호, 휴대폰, 팩스번호, 이메일, 설치 장소, 문의에 직접 적으신 내용</li>
+                <li data-i18n="f.priv.3">보관 기간: 문의 처리와 사후 상담에 필요한 기간만 보관한 뒤 삭제하며, 요청하시면 그 전에도 삭제합니다.</li>
+                <li data-form-mode="online" data-i18n="f.priv.4">전달 방법: 작성 내용은 해외 폼 전달 서비스인 Web3Forms를 거쳐 당사 이메일로 전달됩니다.</li>
+                <li data-i18n="f.priv.5">동의하지 않으실 수 있으며, 이 경우 온라인 접수가 되지 않습니다. 전화(031-477-2701)로도 문의하실 수 있습니다.</li>
+              </ul>
+            </details>
+          </div>
+          <p class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-submit"><span data-i18n="f.a.btn">A/S 신청하기</span></button>
+        </form>
+        <div class="form-done" tabindex="-1" hidden>
+          <h3 data-i18n="f.done.t">접수되었습니다</h3>
+          <p data-i18n="f.done.d">확인 후 연락드리겠습니다. 급한 문의는 031-477-2701로 전화해 주세요.</p>
+          <button type="button" class="btn btn-outline" data-i18n="f.done.b">다시 작성하기</button>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <script src="../js/layout.js?v=20261228" data-part="process"></script>
+    <!-- 정기 점검 -->
+    <section class="section section-tint" id="inspection">
+      <div class="container detail-layout">
+        <div class="detail-media reveal">
+          <img src="../images/service.jpg" data-i18n-attr="alt:svc.alt" alt="전기 제어반을 측정기로 점검하는 모습" loading="lazy" width="1200" height="900">
+        </div>
+        <div class="detail-body reveal">
+          <span class="tag">INSPECTION</span>
+          <h2 data-i18n="mega.services.s2">정기 점검</h2>
+          <p class="lead" data-i18n="sv.ins.lead">UPS는 평소에는 문제가 없어 보여도, 정작 정전이 났을 때 동작하지 않는 경우가 많습니다. 정기 점검으로 문제를 미리 찾아냅니다.</p>
+          <h3 data-i18n="sv.ins.items">주요 점검 항목</h3>
+          <ul class="check-list two">
+            <li data-i18n="sv.ins.1">배터리 전압 · 상태</li>
+            <li data-i18n="sv.ins.2">충전 상태 · 충전 회로</li>
+            <li data-i18n="sv.ins.3">입력 · 출력 전압</li>
+            <li data-i18n="sv.ins.4">부하율 · 용량 여유</li>
+            <li data-i18n="sv.ins.5">냉각 팬 · 내부 온도</li>
+            <li data-i18n="sv.ins.6">이벤트 · 알람 기록</li>
+            <li data-i18n="sv.ins.7">결선 · 단자 상태</li>
+            <li data-i18n="sv.ins.8">설치 환경 (온도 · 먼지)</li>
+          </ul>
+          <p class="note" data-i18n="sv.ins.note">점검 후에는 장비 상태와 조치가 필요한 항목을 정리해 안내해 드립니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 배터리 교체 -->
+    <section class="section" id="battery">
+      <div class="container detail-layout reverse">
+        <div class="detail-media reveal">
+          <img src="../images/product-battery.jpg" data-i18n-attr="alt:products.bat.alt" alt="단자가 줄지어 있는 축전지 뱅크" loading="lazy" width="900" height="600">
+        </div>
+        <div class="detail-body reveal">
+          <span class="tag">BATTERY</span>
+          <h2 data-i18n="mega.services.s3">배터리 교체 · 폐배터리 처리</h2>
+          <p class="lead" data-i18n="sv.bat.lead">UPS 배터리는 소모품입니다. 사용 온도와 방전 횟수에 따라 수명이 줄어들며, 일반적으로 수년 주기로 교체가 필요합니다.</p>
+          <h3 data-i18n="sv.bat.signs">이런 증상이 있다면 교체를 검토하세요</h3>
+          <ul class="check-list warn">
+            <li data-i18n="sv.bat.s1">정전 시 백업 시간이 눈에 띄게 줄었다</li>
+            <li data-i18n="sv.bat.s2">배터리 교체 경고 또는 자가진단 실패 알람이 뜬다</li>
+            <li data-i18n="sv.bat.s3">배터리가 부풀었거나 누액 · 냄새가 있다</li>
+            <li data-i18n="sv.bat.s4">설치 후 오랫동안 배터리를 교체한 적이 없다</li>
+          </ul>
+          <h3 data-i18n="sv.bat.how">교체 진행 방식</h3>
+          <ol class="mini-steps">
+            <li data-i18n="sv.bat.h1">장비 모델 · 배터리 사양 확인</li>
+            <li data-i18n="sv.bat.h2">방문 교체 (가능한 경우 무중단 교체)</li>
+            <li data-i18n="sv.bat.h3">교체 후 충전 · 동작 확인</li>
+            <li data-i18n="sv.bat.h4">폐배터리 수거 · 처리</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 긴급 A/S -->
+    <section class="section section-dark" id="emergency">
+      <div class="container emergency">
+        <div class="section-head left reveal">
+          <p class="eyebrow">EMERGENCY</p>
+          <h2 data-i18n="mega.services.s4">긴급 A/S 출동</h2>
+          <p data-i18n="sv.em.desc">장비 알람, 정전 후 미복구, 이상 소음이나 냄새 등 장애가 발생하면 바로 연락 주세요.</p>
+          <a href="tel:0314772701" class="btn btn-light emergency-tel"><span data-i18n="sv.em.call">전화 접수</span>&nbsp;031-477-2701</a>
+        </div>
+        <div class="emergency-card reveal">
+          <h3 data-i18n="sv.em.prep">접수 시 알려주시면 빠릅니다</h3>
+          <ul class="check-list">
+            <li data-i18n="sv.em.1">장비 제조사 · 모델명 (장비 라벨 사진이면 더 좋습니다)</li>
+            <li data-i18n="sv.em.2">증상 · 알람 내용, 발생 시점</li>
+            <li data-i18n="sv.em.3">설치 장소 주소</li>
+            <li data-i18n="sv.em.4">현장 담당자 연락처</li>
+          </ul>
+          <p class="note" data-i18n="sv.em.safety">연기 · 타는 냄새가 나는 경우 장비 전원을 차단하고 가까이 가지 마세요.</p>
+        </div>
       </div>
     </section>
 
@@ -118,7 +257,7 @@
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.6.q">UPS 방식은 어떤 것을 골라야 하나요?</summary>
-            <div class="faq-body"><p data-i18n="faq.6.a">서버 · 의료 · 산업 설비처럼 중요한 장비에는 전환 시간이 없는 온라인 방식을, 사무실 PC나 네트워크 장비에는 라인인터랙티브 방식을 많이 사용합니다. <a href="products.html#compare">UPS 방식 비교</a>에서 차이를 확인해 보세요.</p></div>
+            <div class="faq-body"><p data-i18n="faq.6.a">서버 · 의료 · 산업 설비처럼 중요한 장비에는 전환 시간이 없는 온라인 방식을, 사무실 PC나 네트워크 장비에는 라인인터랙티브 방식을 많이 사용합니다. <a href="ups.html#compare">UPS 방식 비교</a>에서 차이를 확인해 보세요.</p></div>
           </details>
           <details class="faq-item">
             <summary data-i18n="faq.7.q">다 쓴 배터리는 어떻게 처리하나요?</summary>
@@ -127,11 +266,14 @@
         </div>
       </div>
     </section>
+
   </main>
 
-  <script src="../js/layout.js" data-part="footer"></script>
-  <script src="../js/lang/en.js"></script>
-  <script src="../js/i18n.js"></script>
-  <script src="../js/main.js"></script>
+  <script src="../js/layout.js?v=20261228" data-part="footer"></script>
+  <script src="../js/lang/en.js?v=20261228"></script>
+  <script src="../js/i18n.js?v=20261228"></script>
+  <script src="../js/main.js?v=20261228"></script>
+  <script src="../js/form-config.js?v=20261228"></script>
+  <script src="../js/form.js?v=20261228"></script>
 </body>
 </html>

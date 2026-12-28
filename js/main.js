@@ -29,16 +29,17 @@
     items.forEach(function (item) {
       if (item === except) return;
       item.classList.remove('is-open');
-      item.querySelector('.gnb-link').setAttribute('aria-expanded', 'false');
+      item.querySelector('.gnb-expand').setAttribute('aria-expanded', 'false');
     });
   }
   function setOpen(item, open) {
     item.classList.toggle('is-open', open);
-    item.querySelector('.gnb-link').setAttribute('aria-expanded', String(open));
+    item.querySelector('.gnb-expand').setAttribute('aria-expanded', String(open));
   }
 
   items.forEach(function (item) {
-    var btn = item.querySelector('.gnb-link');
+    var link = item.querySelector('.gnb-link');
+    var btn = item.querySelector('.gnb-expand');
     var timer;
 
     // 데스크톱: hover로 열기
@@ -53,7 +54,19 @@
       timer = setTimeout(function () { setOpen(item, false); }, 120);
     });
 
-    // 클릭 / 키보드 / 모바일 아코디언
+    // 메뉴 이름을 누르면 해당 페이지로 이동, 키보드는 ↓ 로 하위 메뉴 열기
+    link.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowDown' || isMobile()) return;
+      e.preventDefault();
+      closeAll(item);
+      setOpen(item, true);
+      item.querySelector('.mega-col a').focus();
+    });
+    item.addEventListener('focusout', function (e) {
+      if (!isMobile() && !item.contains(e.relatedTarget)) setOpen(item, false);
+    });
+
+    // 모바일: 화살표 버튼으로 하위 메뉴 펼치기
     btn.addEventListener('click', function () {
       var willOpen = !item.classList.contains('is-open');
       closeAll(item);
@@ -123,33 +136,6 @@
     reveals.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
-  /* ---------- 문의 폼 → 메일 앱 ---------- */
-  var form = document.getElementById('contactForm');
-  if (form) {
-    var errorBox = form.querySelector('.form-error');
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var required = form.querySelectorAll('[required]');
-      var ok = true;
-      required.forEach(function (field) {
-        var empty = !field.value.trim();
-        field.classList.toggle('is-invalid', empty);
-        if (empty) ok = false;
-      });
-      errorBox.hidden = ok;
-      if (!ok) return;
-
-      var data = new FormData(form);
-      var subject = tr('form.mail.subject') + ' ' + data.get('type') + ' - ' + data.get('name');
-      var body = tr('form.mail.name') + ': ' + data.get('name') + '\n' +
-                 tr('form.mail.phone') + ': ' + data.get('phone') + '\n' +
-                 tr('form.mail.type') + ': ' + data.get('type') + '\n\n' +
-                 data.get('message');
-      window.location.href = 'mailto:snow6768@naver.com?subject=' +
-        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    });
-  }
-
   /* ---------- 언어 선택 (지구본) ---------- */
   var langMenu = document.querySelector('.lang-menu');
   if (langMenu) {
@@ -196,6 +182,7 @@
       sections.forEach(function (s) {
         if (s.el.getBoundingClientRect().top - line <= 0) current = s;
       });
+      if (!sections.length) return;
       // 페이지 끝에 닿으면 마지막 섹션
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
         current = sections[sections.length - 1];

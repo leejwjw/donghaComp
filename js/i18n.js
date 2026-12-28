@@ -16,10 +16,11 @@
   var KO_EXTRA = {
     'menu.open': '메뉴 열기',
     'menu.close': '메뉴 닫기',
-    'form.mail.subject': '[홈페이지 문의]',
-    'form.mail.name': '이름/회사명',
-    'form.mail.phone': '연락처',
-    'form.mail.type': '문의 유형'
+    'form.sending': '보내는 중입니다…',
+    'form.err.required': '표시된 필수 항목을 입력해 주세요.',
+    'form.err.email': '이메일 주소를 확인해 주세요.',
+    'form.err.agree': '개인정보 수집 · 이용에 동의해 주세요.',
+    'form.err.send': '전송하지 못했습니다. 작성하신 내용은 그대로 남아 있습니다. 잠시 후 다시 시도하거나 031-477-2701로 전화해 주세요.'
   };
 
   var STORAGE_KEY = 'taeil-lang';

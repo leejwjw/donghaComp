@@ -7,10 +7,10 @@
   <meta name="description" content="태일엔지니어링 인사말, 사업 영역, 오시는 길">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/style.css?v=20261228">
 </head>
 <body data-root="../" data-page="about" data-i18n-title="about.page.meta">
-  <script src="../js/layout.js" data-part="header"></script>
+  <script src="../js/layout.js?v=20261228" data-part="header"></script>
 
   <main id="main">
     <section class="page-hero" style="--bg: url('../images/hero.jpg')">
@@ -26,7 +26,6 @@
       <div class="container subnav-inner">
         <a href="#greeting" data-i18n="mega.about.s1">인사말</a>
         <a href="#business" data-i18n="mega.about.s2">사업 영역</a>
-        <a href="#values" data-i18n="mega.about.s3">일하는 방식</a>
         <a href="#location" data-i18n="util.location">오시는 길</a>
       </div>
     </nav>
@@ -46,6 +45,28 @@
           <p class="signature" data-i18n="greet.sign">태일엔지니어링 임직원 일동</p>
         </div>
       </div>
+
+      <!-- 일하는 방식 -->
+      <div class="container greeting-values">
+        <h3 class="greeting-sub reveal" data-i18n="values.title">태일엔지니어링이 일하는 방식</h3>
+        <div class="values-grid">
+          <div class="value-item reveal">
+            <div class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg></div>
+            <h3 data-i18n="values.1.t">정확한 진단</h3>
+            <p data-i18n="values.1.d">현장을 직접 확인하고 부하와 환경을 분석해, 과하지도 부족하지도 않은 구성을 제안합니다.</p>
+          </div>
+          <div class="value-item reveal">
+            <div class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></div>
+            <h3 data-i18n="values.2.t">신속한 대응</h3>
+            <p data-i18n="values.2.d">장애는 기다려주지 않습니다. 접수 즉시 상황을 확인하고 빠르게 조치합니다.</p>
+          </div>
+          <div class="value-item reveal">
+            <div class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+            <h3 data-i18n="values.3.t">책임 있는 사후관리</h3>
+            <p data-i18n="values.3.d">판매로 끝나지 않습니다. 장비 수명이 다할 때까지 점검과 교체를 책임집니다.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 사업 영역 -->
@@ -62,10 +83,10 @@
             <h3 data-i18n="about.v1.t">판매</h3>
             <p data-i18n="biz.1.d">부하 용량과 설치 환경에 맞는 전원 보호 장비를 공급합니다.</p>
             <ul class="spec">
-              <li data-i18n="biz.1.l1">UPS (단상 · 3상, 타워형 · 랙마운트형)</li>
-              <li data-i18n="biz.1.l2">AVR 자동전압조정기 · 정전압 장치</li>
-              <li data-i18n="biz.1.l3">UPS 교체용 배터리 · 산업용 축전지</li>
-              <li data-i18n="biz.1.l4">PDU · 서지보호기 · 전원 부속</li>
+              <li data-i18n="biz.1.l1">UPS (TIU 시리즈 · APC)</li>
+              <li data-i18n="biz.1.l2">AVR 자동전압조정기 · 주파수 변환기</li>
+              <li data-i18n="biz.1.l3">산업용 배터리 (델코 · 세방전지 · 아트라스비엑스)</li>
+              <li data-i18n="biz.1.l4">현장에 맞는 용량으로 주문 제작</li>
             </ul>
           </article>
           <article class="biz-card reveal">
@@ -94,35 +115,8 @@
       </div>
     </section>
 
-    <!-- 일하는 방식 -->
-    <section class="section" id="values">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">HOW WE WORK</p>
-          <h2 data-i18n="values.title">태일엔지니어링이 일하는 방식</h2>
-        </div>
-        <div class="values-grid">
-          <div class="value-item reveal">
-            <div class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg></div>
-            <h3 data-i18n="values.1.t">정확한 진단</h3>
-            <p data-i18n="values.1.d">현장을 직접 확인하고 부하와 환경을 분석해, 과하지도 부족하지도 않은 구성을 제안합니다.</p>
-          </div>
-          <div class="value-item reveal">
-            <div class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg></div>
-            <h3 data-i18n="values.2.t">신속한 대응</h3>
-            <p data-i18n="values.2.d">장애는 기다려주지 않습니다. 접수 즉시 상황을 확인하고 빠르게 조치합니다.</p>
-          </div>
-          <div class="value-item reveal">
-            <div class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
-            <h3 data-i18n="values.3.t">책임 있는 사후관리</h3>
-            <p data-i18n="values.3.d">판매로 끝나지 않습니다. 장비 수명이 다할 때까지 점검과 교체를 책임집니다.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 오시는 길 -->
-    <section class="section section-tint" id="location">
+    <section class="section" id="location">
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">LOCATION</p>
@@ -130,7 +124,7 @@
         </div>
         <div class="location-layout">
           <div class="map-embed reveal">
-            <iframe title="태일엔지니어링 위치 지도" src="https://maps.google.com/maps?q=%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%954%EB%A1%9C420%EB%B2%88%EA%B8%B8%2030&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe data-i18n-attr="title:contact.map.t" title="태일엔지니어링 위치 지도" src="https://maps.google.com/maps?q=%EA%B9%80%ED%8F%AC%ED%95%9C%EA%B0%954%EB%A1%9C420%EB%B2%88%EA%B8%B8%2030&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
           </div>
           <div class="contact-info reveal">
             <dl class="info-list">
@@ -149,9 +143,9 @@
     </section>
   </main>
 
-  <script src="../js/layout.js" data-part="footer"></script>
-  <script src="../js/lang/en.js"></script>
-  <script src="../js/i18n.js"></script>
-  <script src="../js/main.js"></script>
+  <script src="../js/layout.js?v=20261228" data-part="footer"></script>
+  <script src="../js/lang/en.js?v=20261228"></script>
+  <script src="../js/i18n.js?v=20261228"></script>
+  <script src="../js/main.js?v=20261228"></script>
 </body>
 </html>

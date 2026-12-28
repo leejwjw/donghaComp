@@ -7,10 +7,10 @@
   <meta name="description" content="태일엔지니어링 - UPS, AVR, 산업용 배터리 판매와 설치, 점검, 유지보수 전문 기업">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261228">
 </head>
 <body data-root="./" data-page="home">
-  <script src="js/layout.js" data-part="header"></script>
+  <script src="js/layout.js?v=20261228" data-part="header"></script>
 
   <main id="main">
     <!-- 히어로 -->
@@ -20,7 +20,7 @@
         <div class="hero-copy reveal">
           <p class="eyebrow">UPS · AVR · BATTERY</p>
           <h1 data-i18n="hero.title">멈추지 않는 전력,<br><span class="accent">태일엔지니어링</span>이 지킵니다</h1>
-          <p class="hero-desc" data-i18n="hero.desc">무정전 전원장치(UPS)와 자동전압조정기(AVR), 산업용 배터리의 판매부터 설치·점검·교체까지. 장비가 멈추지 않도록 전원의 처음과 끝을 책임집니다.</p>
+          <p class="hero-desc" data-i18n="hero.desc">무정전전원장치(UPS)와 자동전압조정기(AVR), 산업용 배터리의 판매부터 설치·점검·교체까지. 장비가 멈추지 않도록 전원의 처음과 끝을 책임집니다.</p>
           <div class="hero-actions">
             <a href="html/products.html" class="btn btn-light" data-i18n="hero.btn1">제품 살펴보기</a>
             <a href="html/support.html#contact" class="btn btn-ghost" data-i18n="hero.btn2">견적 · A/S 문의</a>
@@ -36,11 +36,11 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
           <span><strong data-i18n="quick.1.t">제품 찾기</strong><small data-i18n="quick.1.d">UPS · AVR · 배터리</small></span>
         </a>
-        <a href="html/services.html#battery" class="quick-item">
+        <a href="html/support.html#battery" class="quick-item">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="12" height="12" rx="2"/><path d="M19 11v4M9 4v3M13 4v3"/></svg>
           <span><strong data-i18n="quick.2.t">배터리 교체</strong><small data-i18n="quick.2.d">교체 시기 · 방문 교체</small></span>
         </a>
-        <a href="html/services.html#emergency" class="quick-item">
+        <a href="html/support.html#emergency" class="quick-item">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg>
           <span><strong data-i18n="quick.3.t">긴급 A/S</strong><small data-i18n="quick.3.d">장애 접수 · 출동</small></span>
         </a>
@@ -61,17 +61,17 @@
         </div>
 
         <div class="product-grid">
-          <a class="product-card reveal" href="html/products.html#ups">
+          <a class="product-card reveal" href="html/ups.html">
             <div class="product-thumb"><img src="images/product-ups.jpg" data-i18n-attr="alt:products.ups.alt" alt="전력 설비 캐비닛이 늘어선 설비실" loading="lazy" width="900" height="518"></div>
             <div class="product-body">
               <span class="tag">UPS</span>
-              <h3 data-i18n="products.ups.title">무정전 전원장치 (UPS)</h3>
+              <h3 data-i18n="products.ups.title">무정전전원장치 (UPS)</h3>
               <p data-i18n="products.ups.desc">정전·순간정전 시에도 끊김 없이 전원을 공급해 서버, 네트워크, 제어 장비를 보호합니다.</p>
               <span class="text-link" data-i18n="more">자세히 보기</span>
             </div>
           </a>
-          <a class="product-card reveal" href="html/products.html#avr">
-            <div class="product-thumb"><img src="images/product-avr.jpg" data-i18n-attr="alt:products.avr.alt" alt="전압 제어 장치가 설치된 전기 제어반" loading="lazy" width="900" height="600"></div>
+          <a class="product-card reveal" href="html/avr.html">
+            <div class="product-thumb contain"><img src="images/avr-unit.jpg" data-i18n-attr="alt:avr.alt" alt="전압계와 전류계가 달린 AVR 본체" loading="lazy" width="1000" height="750"></div>
             <div class="product-body">
               <span class="tag">AVR</span>
               <h3 data-i18n="products.avr.title">자동전압조정기 (AVR)</h3>
@@ -79,7 +79,16 @@
               <span class="text-link" data-i18n="more">자세히 보기</span>
             </div>
           </a>
-          <a class="product-card reveal" href="html/products.html#battery">
+          <a class="product-card reveal" href="html/frequency-converter.html">
+            <div class="product-thumb"><img src="images/product-avr.jpg" data-i18n-attr="alt:products.panel.alt" alt="제어 장치가 설치된 전기 제어반" loading="lazy" width="1000" height="750"></div>
+            <div class="product-body">
+              <span class="tag">CONVERTER</span>
+              <h3 data-i18n="cat.fc">주파수 변환기</h3>
+              <p data-i18n="cat.fc.d">50Hz와 60Hz를 바꿔 해외 규격 장비와 시험 설비에 맞는 전원을 공급합니다.</p>
+              <span class="text-link" data-i18n="more">자세히 보기</span>
+            </div>
+          </a>
+          <a class="product-card reveal" href="html/battery.html">
             <div class="product-thumb"><img src="images/product-battery.jpg" data-i18n-attr="alt:products.bat.alt" alt="단자가 줄지어 있는 축전지 뱅크" loading="lazy" width="900" height="600"></div>
             <div class="product-body">
               <span class="tag">BATTERY</span>
@@ -88,16 +97,15 @@
               <span class="text-link" data-i18n="more">자세히 보기</span>
             </div>
           </a>
-          <a class="product-card reveal" href="html/products.html#accessory">
-            <div class="product-thumb"><img src="images/product-accessory.jpg" data-i18n-attr="alt:products.acc.alt" alt="여러 장비가 연결된 멀티탭" loading="lazy" width="900" height="600"></div>
-            <div class="product-body">
-              <span class="tag">ACCESSORY</span>
-              <h3 data-i18n="products.acc.title">PDU · 서지보호기</h3>
-              <p data-i18n="products.acc.desc">랙 전원 분배와 낙뢰·서지 보호로 전원 계통 전체의 안정성을 높입니다.</p>
-              <span class="text-link" data-i18n="more">자세히 보기</span>
-            </div>
-          </a>
         </div>
+      </div>
+    </section>
+
+    <!-- APC 안내 -->
+    <section class="link-band">
+      <div class="container link-band-inner">
+        <div><h2 data-i18n="ups.apc.t">글로벌 표준 랙 · 타워형 UPS가 필요하신가요?</h2><p data-i18n="ups.apc.d">APC by Schneider Electric 제품도 공식 취급합니다.</p></div>
+        <a href="html/apc.html" class="btn btn-primary" data-i18n="ups.apc.btn">APC UPS 보기</a>
       </div>
     </section>
 
@@ -155,10 +163,10 @@
             <p data-i18n="svc.desc">판매로 끝나지 않습니다. 장비가 수명을 다할 때까지 전원 설비를 관리합니다.</p>
           </div>
           <ul class="service-links reveal">
-            <li><a href="html/services.html#process"><strong data-i18n="svc.1.t">현장 진단 · 설계</strong><span data-i18n="svc.1.d">부하 용량과 설치 환경을 확인하고 최적의 장비와 구성을 제안합니다.</span></a></li>
-            <li><a href="html/services.html#inspection"><strong data-i18n="svc.3.t">정기 점검</strong><span data-i18n="svc.3.d">배터리 상태, 부하율, 동작 이력을 점검해 장애를 미리 예방합니다.</span></a></li>
-            <li><a href="html/services.html#battery"><strong data-i18n="mega.services.s3">배터리 교체 · 폐배터리 처리</strong><span data-i18n="svc.bat.short">교체가 필요한 신호와 교체 진행 방식을 안내합니다.</span></a></li>
-            <li><a href="html/services.html#emergency"><strong data-i18n="mega.services.s4">긴급 A/S 출동</strong><span data-i18n="svc.em.short">장애가 발생하면 바로 연락 주세요.</span></a></li>
+            <li><a href="html/support.html#process"><strong data-i18n="svc.1.t">현장 진단 · 설계</strong><span data-i18n="svc.1.d">부하 용량과 설치 환경을 확인하고 최적의 장비와 구성을 제안합니다.</span></a></li>
+            <li><a href="html/support.html#inspection"><strong data-i18n="svc.3.t">정기 점검</strong><span data-i18n="svc.3.d">배터리 상태, 부하율, 동작 이력을 점검해 장애를 미리 예방합니다.</span></a></li>
+            <li><a href="html/support.html#battery"><strong data-i18n="mega.services.s3">배터리 교체 · 폐배터리 처리</strong><span data-i18n="svc.bat.short">교체가 필요한 신호와 교체 진행 방식을 안내합니다.</span></a></li>
+            <li><a href="html/support.html#emergency"><strong data-i18n="mega.services.s4">긴급 A/S 출동</strong><span data-i18n="svc.em.short">장애가 발생하면 바로 연락 주세요.</span></a></li>
           </ul>
         </div>
       </div>
@@ -171,7 +179,7 @@
           <h2 data-i18n="band.title">UPS 배터리, 교체 시기가 지나지 않았나요?</h2>
           <p data-i18n="band.desc">UPS 배터리는 사용 환경에 따라 성능이 떨어집니다. 정전 순간 동작하지 않는 일이 없도록 지금 점검을 받아보세요.</p>
         </div>
-        <a href="html/support.html#contact" class="btn btn-light" data-i18n="band.btn">점검 신청하기</a>
+        <a href="html/support.html#as" class="btn btn-light" data-i18n="band.btn">점검 신청하기</a>
       </div>
     </section>
 
@@ -186,7 +194,7 @@
         <div class="about-text reveal">
           <p data-i18n="about.desc">태일엔지니어링은 UPS, AVR, 배터리를 중심으로 전원 보호 장비의 판매와 서비스를 전문으로 하는 기업입니다. 정전과 전압 변동은 예고 없이 찾아옵니다. 우리는 고객의 장비가 어떤 순간에도 멈추지 않도록, 현장에 맞는 제품을 제안하고 설치 이후의 관리까지 책임지고 있습니다.</p>
           <ul class="value-list">
-            <li><strong data-i18n="about.v1.t">판매</strong><span data-i18n="about.v1.d">UPS · AVR · 배터리 · 액세서리</span></li>
+            <li><strong data-i18n="about.v1.t">판매</strong><span data-i18n="about.v1.d">UPS · AVR · 주파수 변환기 · 배터리</span></li>
             <li><strong data-i18n="about.v2.t">시공</strong><span data-i18n="about.v2.d">현장 진단 · 설치 · 시운전</span></li>
             <li><strong data-i18n="about.v3.t">서비스</strong><span data-i18n="about.v3.d">정기 점검 · 배터리 교체 · 긴급 A/S</span></li>
           </ul>
@@ -208,16 +216,16 @@
           <li><span data-i18n="contact.email">이메일</span><a href="mailto:snow6768@naver.com">snow6768@naver.com</a></li>
         </ul>
         <div class="btn-row">
-          <a href="html/support.html#contact" class="btn btn-primary" data-i18n="form.title">온라인 문의</a>
+          <a href="html/support.html#contact" class="btn btn-primary" data-i18n="cta.quote">견적 문의</a>
           <a href="html/support.html#faq" class="btn btn-outline" data-i18n="mega.support.s3">자주 묻는 질문</a>
         </div>
       </div>
     </section>
   </main>
 
-  <script src="js/layout.js" data-part="footer"></script>
-  <script src="js/lang/en.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/layout.js?v=20261228" data-part="footer"></script>
+  <script src="js/lang/en.js?v=20261228"></script>
+  <script src="js/i18n.js?v=20261228"></script>
+  <script src="js/main.js?v=20261228"></script>
 </body>
 </html>
