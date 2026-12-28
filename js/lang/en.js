@@ -667,7 +667,6 @@ window.LANG_EN = {
   'f.done.d': 'We will check it and contact you. For anything urgent, please call +82-31-477-2701.',
   'f.done.b': 'Write another',
   'f.mode.on': 'Your request goes straight to our staff. Fields marked * are required.',
-  'f.mode.mail': 'Your email app will open with what you wrote. Fields marked * are required.',
   'f.agree': 'I agree to the collection and use of my personal information.',
   'f.priv.t': 'View details',
   'f.priv.1': 'Purpose: answering inquiries, preparing quotes and arranging service visits',

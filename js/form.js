@@ -5,15 +5,9 @@
   'use strict';
 
   var CFG = window.FORM_CONFIG || {};
-  var ONLINE = !!CFG.accessKey;
   var ENDPOINT = 'https://api.web3forms.com/submit';
 
   function tr(key) { return window.I18N ? window.I18N.t(key) : key; }
-
-  // 전송 방식에 맞는 안내 문구만 보여준다
-  document.querySelectorAll('[data-form-mode]').forEach(function (el) {
-    el.hidden = el.getAttribute('data-form-mode') !== (ONLINE ? 'online' : 'mail');
-  });
 
   document.querySelectorAll('form[data-inquiry]').forEach(function (form) {
     var errorBox = form.querySelector('.form-error');
@@ -67,11 +61,6 @@
       return rows;
     }
 
-    function sendMail(subject, rows) {
-      var body = rows.map(function (r) { return r[0] + ': ' + r[1]; }).join('\n');
-      window.location.href = 'mailto:' + CFG.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    }
-
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!validate()) return;
@@ -79,7 +68,7 @@
       var rows = collect();
       var who = form.querySelector('[data-who]').value.trim();
       var subject = '[홈페이지 ' + form.getAttribute('data-inquiry') + '] ' + who;
-      if (!ONLINE) { sendMail(subject, rows); return; }
+      if (!CFG.accessKey) { showError('form.err.send'); return; }
 
       var data = { access_key: CFG.accessKey, subject: subject, from_name: '태일엔지니어링 홈페이지' };
       var trap = form.querySelector('[name="botcheck"]');
