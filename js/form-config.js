@@ -5,5 +5,5 @@
  *             비어 있으면 전송되지 않고 전화 안내가 표시된다.
  */
 window.FORM_CONFIG = {
-  accessKey: 'ab93b772-946e-4436-8316-d1fe1744c4bc'
+  accessKey: 'c343132d-199e-4575-86c4-ff056b0919f0'
 };
